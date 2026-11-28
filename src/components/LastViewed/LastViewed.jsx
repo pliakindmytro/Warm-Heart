@@ -6,44 +6,14 @@ import LastViewedCard from "../LastViewedCard/LastViewedCard";
 import { useLastViewed } from "../../contexts/LastViewedContext";
 
 import styles from "./LastViewed.module.css";
+import useFetchIds from "../../hooks/useFetchIds";
 
 export default function LastViewed() {
   const { lastViewedCards } = useLastViewed();
 
-  const [data, setData] = useState([]);
-  const [loading, setLoading] = useState(false);
+  const [data, loading] = useFetchIds(lastViewedCards);
 
   const isEmptyData = data.length === 0;
-
-  useEffect(() => {
-    async function fetchLastViewed() {
-      try {
-        setLoading(true);
-        const products = await Promise.all(
-          lastViewedCards.map((id) =>
-            fetch(`http://localhost:3001/products/${id}`).then((res) => {
-              if (!res.ok) throw new Error("Product not found");
-              return res.json();
-            }),
-          ),
-        );
-
-        setData(products);
-      } catch (error) {
-        console.error(error);
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    if (lastViewedCards.length) {
-      fetchLastViewed();
-    } else {
-      setData([]);
-    }
-  }, [lastViewedCards]);
-
-  console.log(data);
 
   return (
     <div className={styles.lastViewed}>

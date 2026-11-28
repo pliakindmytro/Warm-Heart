@@ -2,10 +2,28 @@ import NumButton from "../NumButton/NumButton";
 
 import styles from "./Counter.module.css";
 
-export default function Counter() {
+export default function Counter({ count = 1, setCount, dispatch, productId }) {
+  const handleMinusCounter = () => {
+    if (count <= 1) return;
+
+    if (dispatch) {
+      dispatch({ type: "cart/decrease", payload: productId });
+    } else {
+      setCount((c) => c - 1);
+    }
+  };
+
+  const handlePlusCounter = () => {
+    if (dispatch) {
+      dispatch({ type: "cart/increase", payload: productId });
+    } else {
+      setCount((c) => c + 1);
+    }
+  };
+
   return (
     <div className={styles.counter}>
-      <button className={styles.minus}>
+      <button className={styles.minus} onClick={handleMinusCounter}>
         <svg
           width="23"
           height="3"
@@ -17,9 +35,9 @@ export default function Counter() {
         </svg>
       </button>
 
-      <NumButton num={1} active={true} />
+      <NumButton num={count} active={true} onClick={handlePlusCounter} />
 
-      <button className={styles.plus}>
+      <button className={styles.plus} onClick={handlePlusCounter}>
         <svg
           width="23"
           height="23"

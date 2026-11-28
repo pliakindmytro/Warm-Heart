@@ -11,4 +11,6 @@
   align-items: center;
   background-color: transparent;
   border: none;
+  height: 45px;
+  cursor: pointer;
 }

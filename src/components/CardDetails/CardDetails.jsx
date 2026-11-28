@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
 
 import Loader from "../Loader/Loader";
-import AddToCard from "../AddToCard/AddToCard";
+import AddToCart from "../AddToCard/AddToCart";
 
 import useFetch from "../../hooks/useFetch";
 
@@ -41,7 +41,7 @@ export default function CardDetails() {
                 Color: <strong>{data.color}</strong>
               </p>
             </div>
-            <AddToCard />
+            <AddToCart />
           </div>
         </div>
       )}

@@ -9,23 +9,26 @@ import ContactsPage from "../../pages/ContactsPage";
 import AuthPage from "../../pages/AuthPage";
 
 import { LastViewedProvider } from "../../contexts/LastViewedContext";
+import { ShoppingCartProvider } from "../../contexts/ShoppingCartContext";
 
 function App() {
   return (
-    <LastViewedProvider>
-      <BrowserRouter>
-        <Routes>
-          <Route element={<MainLayout />}>
-            <Route index element={<MainPage />} />
-            <Route path="shop" element={<ShopPage />} />
-            <Route path="shop/:id" element={<CardPage />} />
-            <Route path="cart" element={<ShoppingCartPage />} />
-            <Route path="contacts" element={<ContactsPage />} />
-            <Route path="login" element={<AuthPage />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </LastViewedProvider>
+    <ShoppingCartProvider>
+      <LastViewedProvider>
+        <BrowserRouter>
+          <Routes>
+            <Route element={<MainLayout />}>
+              <Route index element={<MainPage />} />
+              <Route path="shop" element={<ShopPage />} />
+              <Route path="shop/:id" element={<CardPage />} />
+              <Route path="cart" element={<ShoppingCartPage />} />
+              <Route path="contacts" element={<ContactsPage />} />
+              <Route path="login" element={<AuthPage />} />
+            </Route>
+          </Routes>
+        </BrowserRouter>
+      </LastViewedProvider>
+    </ShoppingCartProvider>
   );
 }
 

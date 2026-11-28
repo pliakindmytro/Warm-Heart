@@ -1,8 +1,12 @@
 import { Link } from "react-router-dom";
 
+import { useShoppingCart } from "../../contexts/ShoppingCartContext";
+
 import styles from "./Bag.module.css";
 
 export default function Bag({ logo = true, classCart }) {
+  const { cartLength } = useShoppingCart();
+
   return (
     <Link to="/cart" className={styles.bag}>
       {logo && (
@@ -39,7 +43,7 @@ export default function Bag({ logo = true, classCart }) {
 
       <p className={classCart}>Cart</p>
 
-      <span>(4)</span>
+      <span>({cartLength})</span>
     </Link>
   );
 }

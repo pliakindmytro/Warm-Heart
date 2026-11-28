@@ -76,6 +76,7 @@
   border: none;
   background-color: transparent;
   grid-column: 2;
+  cursor: pointer;
 }
 
 .counter {

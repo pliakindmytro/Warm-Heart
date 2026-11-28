@@ -1,20 +1,22 @@
 import Counter from "../Counter/Counter";
 
-import { popularProducts } from "../../data/popularProducts";
+import { useShoppingCart } from "../../contexts/ShoppingCartContext";
 
 import styles from "./ShoppingCartList.module.css";
 
-export default function ShoppingCartList() {
+export default function ShoppingCartList({ cartProducts }) {
   return (
     <ul className={styles.list}>
-      {popularProducts.map((product, i) => (
-        <Card product={product} key={product.id} isLast={i === popularProducts.length - 1} />
+      {cartProducts.map((product, i) => (
+        <Card product={product} key={product.id} isLast={i === cartProducts.length - 1} />
       ))}
     </ul>
   );
 }
 
 function Card({ product, isLast }) {
+  const { dispatch } = useShoppingCart();
+
   return (
     <li className={styles.product}>
       <div className={styles.dividerTop}></div>
@@ -25,7 +27,13 @@ function Card({ product, isLast }) {
         <div className={styles.name}>{product.name}</div>
 
         <div className={styles.wrapperBtn}>
-          <button className={styles.close}>
+          <button
+            className={styles.close}
+            onClick={() => {
+              console.log("click");
+              dispatch({ type: "cart/deleteItem", payload: product.id });
+            }}
+          >
             <svg
               width="12"
               height="12"
@@ -47,10 +55,10 @@ function Card({ product, isLast }) {
         <div className={styles.description}>{product.size}</div>
 
         <div className={styles.counter}>
-          <Counter />
+          <Counter count={product.count} dispatch={dispatch} productId={product.id} />
         </div>
 
-        <div className={styles.price}>€{product.price}</div>
+        <div className={styles.price}>€{product.price * product.count}</div>
       </div>
 
       {isLast && <div className={styles.dividerBottom}></div>}

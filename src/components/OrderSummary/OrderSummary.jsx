@@ -2,7 +2,9 @@ import Button from "../Button/Button";
 
 import styles from "./OrderSummary.module.css";
 
-export default function OrderSummary() {
+export default function OrderSummary({ cartProducts }) {
+  const totalPrice = cartProducts.reduce((sum, product) => sum + product.price * product.count, 0);
+
   return (
     <div className={styles.order}>
       <h2 className={styles.title}>Order summary</h2>
@@ -11,7 +13,7 @@ export default function OrderSummary() {
         <div className={styles.subtotal}>
           <p>Subtotal:</p>
           <p>
-            <strong>€955</strong>
+            <strong>€{totalPrice}</strong>
           </p>
         </div>
 
@@ -27,7 +29,7 @@ export default function OrderSummary() {
             <strong>Total:</strong>
           </p>
           <p>
-            <strong>€955</strong>
+            <strong>€{totalPrice}</strong>
           </p>
         </div>
       </div>
