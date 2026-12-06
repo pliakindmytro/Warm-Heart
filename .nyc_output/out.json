@@ -1,0 +1,6436 @@
+{
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Button/Button.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Button/Button.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 103
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 14,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Button",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 72
+          },
+          "end": {
+            "line": 15,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 869,
+      "1": 3499
+    },
+    "f": {
+      "0": 3499
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,OAAO,EAAE,UAAU,OAAO,WAAW,WAAW;CACtE,OACE,wBAAC,UAAD;EAAQ,WAAW,GAAG,OAAO,OAAO,GAAG;EAAoB;EAAgB;EACxE;CACK;;;;;AAEZ",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Button/Button.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "705ea9f4490c6366b443e42635066260fcfb1eab"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/ShoppingCartContext.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/ShoppingCartContext.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 107
+        }
+      },
+      "1": {
+        "start": {
+          "line": 4,
+          "column": 28
+        },
+        "end": {
+          "line": 4,
+          "column": 43
+        }
+      },
+      "2": {
+        "start": {
+          "line": 5,
+          "column": 21
+        },
+        "end": {
+          "line": 8,
+          "column": 2
+        }
+      },
+      "3": {
+        "start": {
+          "line": 9,
+          "column": 16
+        },
+        "end": {
+          "line": 32,
+          "column": 1
+        }
+      },
+      "4": {
+        "start": {
+          "line": 10,
+          "column": 1
+        },
+        "end": {
+          "line": 31,
+          "column": 2
+        }
+      },
+      "5": {
+        "start": {
+          "line": 12,
+          "column": 24
+        },
+        "end": {
+          "line": 12,
+          "column": 81
+        }
+      },
+      "6": {
+        "start": {
+          "line": 12,
+          "column": 48
+        },
+        "end": {
+          "line": 12,
+          "column": 80
+        }
+      },
+      "7": {
+        "start": {
+          "line": 13,
+          "column": 3
+        },
+        "end": {
+          "line": 18,
+          "column": 4
+        }
+      },
+      "8": {
+        "start": {
+          "line": 14,
+          "column": 4
+        },
+        "end": {
+          "line": 17,
+          "column": 17
+        }
+      },
+      "9": {
+        "start": {
+          "line": 14,
+          "column": 34
+        },
+        "end": {
+          "line": 17,
+          "column": 15
+        }
+      },
+      "10": {
+        "start": {
+          "line": 19,
+          "column": 3
+        },
+        "end": {
+          "line": 19,
+          "column": 37
+        }
+      },
+      "11": {
+        "start": {
+          "line": 21,
+          "column": 26
+        },
+        "end": {
+          "line": 21,
+          "column": 106
+        }
+      },
+      "12": {
+        "start": {
+          "line": 21,
+          "column": 59
+        },
+        "end": {
+          "line": 21,
+          "column": 104
+        }
+      },
+      "13": {
+        "start": {
+          "line": 22,
+          "column": 24
+        },
+        "end": {
+          "line": 25,
+          "column": 15
+        }
+      },
+      "14": {
+        "start": {
+          "line": 22,
+          "column": 54
+        },
+        "end": {
+          "line": 25,
+          "column": 13
+        }
+      },
+      "15": {
+        "start": {
+          "line": 26,
+          "column": 24
+        },
+        "end": {
+          "line": 29,
+          "column": 15
+        }
+      },
+      "16": {
+        "start": {
+          "line": 26,
+          "column": 54
+        },
+        "end": {
+          "line": 29,
+          "column": 13
+        }
+      },
+      "17": {
+        "start": {
+          "line": 30,
+          "column": 11
+        },
+        "end": {
+          "line": 30,
+          "column": 50
+        }
+      },
+      "18": {
+        "start": {
+          "line": 34,
+          "column": 26
+        },
+        "end": {
+          "line": 34,
+          "column": 59
+        }
+      },
+      "19": {
+        "start": {
+          "line": 35,
+          "column": 20
+        },
+        "end": {
+          "line": 35,
+          "column": 31
+        }
+      },
+      "20": {
+        "start": {
+          "line": 36,
+          "column": 1
+        },
+        "end": {
+          "line": 47,
+          "column": 10
+        }
+      },
+      "21": {
+        "start": {
+          "line": 49,
+          "column": 24
+        },
+        "end": {
+          "line": 53,
+          "column": 1
+        }
+      },
+      "22": {
+        "start": {
+          "line": 50,
+          "column": 17
+        },
+        "end": {
+          "line": 50,
+          "column": 48
+        }
+      },
+      "23": {
+        "start": {
+          "line": 51,
+          "column": 1
+        },
+        "end": {
+          "line": 51,
+          "column": 105
+        }
+      },
+      "24": {
+        "start": {
+          "line": 51,
+          "column": 28
+        },
+        "end": {
+          "line": 51,
+          "column": 105
+        }
+      },
+      "25": {
+        "start": {
+          "line": 52,
+          "column": 1
+        },
+        "end": {
+          "line": 52,
+          "column": 16
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "(anonymous_0)",
+        "decl": {
+          "start": {
+            "line": 9,
+            "column": 16
+          },
+          "end": {
+            "line": 9,
+            "column": 17
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 35
+          },
+          "end": {
+            "line": 32,
+            "column": 1
+          }
+        },
+        "line": 9
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 12,
+            "column": 35
+          },
+          "end": {
+            "line": 12,
+            "column": 36
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 12,
+            "column": 48
+          },
+          "end": {
+            "line": 12,
+            "column": 80
+          }
+        },
+        "line": 12
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 14,
+            "column": 21
+          },
+          "end": {
+            "line": 14,
+            "column": 22
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 14,
+            "column": 34
+          },
+          "end": {
+            "line": 17,
+            "column": 15
+          }
+        },
+        "line": 14
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 21,
+            "column": 46
+          },
+          "end": {
+            "line": 21,
+            "column": 47
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 21,
+            "column": 59
+          },
+          "end": {
+            "line": 21,
+            "column": 104
+          }
+        },
+        "line": 21
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 22,
+            "column": 41
+          },
+          "end": {
+            "line": 22,
+            "column": 42
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 22,
+            "column": 54
+          },
+          "end": {
+            "line": 25,
+            "column": 13
+          }
+        },
+        "line": 22
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 26,
+            "column": 41
+          },
+          "end": {
+            "line": 26,
+            "column": 42
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 26,
+            "column": 54
+          },
+          "end": {
+            "line": 29,
+            "column": 13
+          }
+        },
+        "line": 26
+      },
+      "6": {
+        "name": "ShoppingCartProvider",
+        "decl": {
+          "start": {
+            "line": 33,
+            "column": 9
+          },
+          "end": {
+            "line": 33,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 33,
+            "column": 44
+          },
+          "end": {
+            "line": 48,
+            "column": 1
+          }
+        },
+        "line": 33
+      },
+      "7": {
+        "name": "(anonymous_7)",
+        "decl": {
+          "start": {
+            "line": 49,
+            "column": 24
+          },
+          "end": {
+            "line": 49,
+            "column": 25
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 49,
+            "column": 30
+          },
+          "end": {
+            "line": 53,
+            "column": 1
+          }
+        },
+        "line": 49
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 10,
+            "column": 1
+          },
+          "end": {
+            "line": 31,
+            "column": 2
+          }
+        },
+        "type": "switch",
+        "locations": [
+          {
+            "start": {
+              "line": 11,
+              "column": 2
+            },
+            "end": {
+              "line": 20,
+              "column": 3
+            }
+          },
+          {
+            "start": {
+              "line": 21,
+              "column": 2
+            },
+            "end": {
+              "line": 21,
+              "column": 106
+            }
+          },
+          {
+            "start": {
+              "line": 22,
+              "column": 2
+            },
+            "end": {
+              "line": 25,
+              "column": 15
+            }
+          },
+          {
+            "start": {
+              "line": 26,
+              "column": 2
+            },
+            "end": {
+              "line": 29,
+              "column": 15
+            }
+          },
+          {
+            "start": {
+              "line": 30,
+              "column": 2
+            },
+            "end": {
+              "line": 30,
+              "column": 50
+            }
+          }
+        ],
+        "line": 10
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 3
+          },
+          "end": {
+            "line": 18,
+            "column": 4
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 13,
+              "column": 3
+            },
+            "end": {
+              "line": 18,
+              "column": 4
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 13
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 14,
+            "column": 34
+          },
+          "end": {
+            "line": 17,
+            "column": 15
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 14,
+              "column": 69
+            },
+            "end": {
+              "line": 17,
+              "column": 5
+            }
+          },
+          {
+            "start": {
+              "line": 17,
+              "column": 8
+            },
+            "end": {
+              "line": 17,
+              "column": 15
+            }
+          }
+        ],
+        "line": 14
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 22,
+            "column": 54
+          },
+          "end": {
+            "line": 25,
+            "column": 13
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 22,
+              "column": 102
+            },
+            "end": {
+              "line": 25,
+              "column": 3
+            }
+          },
+          {
+            "start": {
+              "line": 25,
+              "column": 6
+            },
+            "end": {
+              "line": 25,
+              "column": 13
+            }
+          }
+        ],
+        "line": 22
+      },
+      "4": {
+        "loc": {
+          "start": {
+            "line": 26,
+            "column": 54
+          },
+          "end": {
+            "line": 29,
+            "column": 13
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 26,
+              "column": 102
+            },
+            "end": {
+              "line": 29,
+              "column": 3
+            }
+          },
+          {
+            "start": {
+              "line": 29,
+              "column": 6
+            },
+            "end": {
+              "line": 29,
+              "column": 13
+            }
+          }
+        ],
+        "line": 26
+      },
+      "5": {
+        "loc": {
+          "start": {
+            "line": 51,
+            "column": 1
+          },
+          "end": {
+            "line": 51,
+            "column": 105
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 51,
+              "column": 1
+            },
+            "end": {
+              "line": 51,
+              "column": 105
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 51
+      }
+    },
+    "s": {
+      "0": 533,
+      "1": 533,
+      "2": 533,
+      "3": 533,
+      "4": 312,
+      "5": 312,
+      "6": 402,
+      "7": 312,
+      "8": 90,
+      "9": 180,
+      "10": 222,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 1681,
+      "19": 1681,
+      "20": 1681,
+      "21": 533,
+      "22": 2416,
+      "23": 2416,
+      "24": 18,
+      "25": 2398
+    },
+    "f": {
+      "0": 312,
+      "1": 402,
+      "2": 180,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 1681,
+      "7": 2416
+    },
+    "b": {
+      "0": [312, 0, 0, 0, 0],
+      "1": [90, 222],
+      "2": [90, 90],
+      "3": [0, 0],
+      "4": [0, 0],
+      "5": [18, 2398]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,eAAe,YAAY,kBAAkB;;;AAEtD,MAAM,sBAAsB,cAAc;AAE1C,MAAM,eAAe,CAAC;CAAE,IAAI;CAAG,OAAO;AAAE,CAAC;AAEzC,MAAM,WAAW,OAAO,WAAW;CACjC,QAAQ,OAAO,MAAf;EACE,KAAK,gBAAgB;GACnB,MAAM,eAAe,MAAM,MAAM,YAAY,QAAQ,OAAO,OAAO,QAAQ,EAAE;GAE7E,IAAI,cAAc;IAChB,OAAO,MAAM,KAAK,YAChB,QAAQ,OAAO,OAAO,QAAQ,KAC1B;KAAE,GAAG;KAAS,OAAO,QAAQ,QAAQ,OAAO,QAAQ;IAAM,IAC1D,OACN;GACF;GAEA,OAAO,CAAC,GAAG,OAAO,OAAO,OAAO;EAClC;EAEA,KAAK,mBACH,OAAO,MAAM,QAAQ,YAAY,OAAO,QAAQ,EAAE,MAAM,OAAO,OAAO,OAAO,CAAC;EAEhF,KAAK,iBACH,OAAO,MAAM,KAAK,YAChB,OAAO,QAAQ,EAAE,MAAM,OAAO,OAAO,OAAO,IACxC;GAAE,GAAG;GAAS,OAAO,QAAQ,QAAQ;EAAE,IACvC,OACN;EAEF,KAAK,iBACH,OAAO,MAAM,KAAK,YAChB,OAAO,QAAQ,EAAE,MAAM,OAAO,OAAO,OAAO,IACxC;GAAE,GAAG;GAAS,OAAO,QAAQ,QAAQ;EAAE,IACvC,OACN;EAEF,SACE,MAAM,IAAI,MAAM,qBAAqB;CACzC;AACF;AAEA,SAAS,qBAAqB,EAAE,YAAY;CAC1C,MAAM,CAAC,MAAM,YAAY,WAAW,SAAS,YAAY;CAEzD,MAAM,aAAa,KAAK;CAExB,OACE,wBAAC,oBAAoB,UAArB;EAA8B,OAAO;GAAE;GAAM;GAAY;EAAS;EAC/D;CAC2B;;;;;AAElC;AAEA,MAAM,wBAAwB;CAC5B,MAAM,UAAU,WAAW,mBAAmB;CAC9C,IAAI,YAAY,WACd,MAAM,IAAI,MAAM,2DAA2D;CAC7E,OAAO;AACT;AAEA,SAAS,sBAAsB",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/ShoppingCartContext.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "b86f03c827e193747b7f960227352a61fc1125f6"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NumButton/NumButton.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NumButton/NumButton.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 109
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 13,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "NumButton",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 68
+          },
+          "end": {
+            "line": 14,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 41
+          },
+          "end": {
+            "line": 4,
+            "column": 55
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 4,
+              "column": 50
+            },
+            "end": {
+              "line": 4,
+              "column": 55
+            }
+          }
+        ],
+        "line": 4
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 31
+          },
+          "end": {
+            "line": 6,
+            "column": 58
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 6,
+              "column": 40
+            },
+            "end": {
+              "line": 6,
+              "column": 53
+            }
+          },
+          {
+            "start": {
+              "line": 6,
+              "column": 56
+            },
+            "end": {
+              "line": 6,
+              "column": 58
+            }
+          }
+        ],
+        "line": 6
+      }
+    },
+    "s": {
+      "0": 649,
+      "1": 2425
+    },
+    "f": {
+      "0": 2425
+    },
+    "b": {
+      "0": [30],
+      "1": [2395, 30]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,UAAU,EAAE,KAAK,SAAS,OAAO,WAAW;CAClE,OACE,wBAAC,OAAD;EAAK,WAAW,GAAG,OAAO,KAAK,GAAG,SAAS,OAAO,SAAS;EAAe;YACvE;CACE;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NumButton/NumButton.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "c5515fca56bf4569ae9f21d15a6f447a8ac6bc48"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Counter/Counter.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Counter/Counter.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 105
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 28
+        },
+        "end": {
+          "line": 16,
+          "column": 2
+        }
+      },
+      "2": {
+        "start": {
+          "line": 7,
+          "column": 2
+        },
+        "end": {
+          "line": 7,
+          "column": 25
+        }
+      },
+      "3": {
+        "start": {
+          "line": 7,
+          "column": 18
+        },
+        "end": {
+          "line": 7,
+          "column": 25
+        }
+      },
+      "4": {
+        "start": {
+          "line": 8,
+          "column": 2
+        },
+        "end": {
+          "line": 15,
+          "column": 3
+        }
+      },
+      "5": {
+        "start": {
+          "line": 9,
+          "column": 3
+        },
+        "end": {
+          "line": 12,
+          "column": 6
+        }
+      },
+      "6": {
+        "start": {
+          "line": 14,
+          "column": 3
+        },
+        "end": {
+          "line": 14,
+          "column": 26
+        }
+      },
+      "7": {
+        "start": {
+          "line": 14,
+          "column": 19
+        },
+        "end": {
+          "line": 14,
+          "column": 24
+        }
+      },
+      "8": {
+        "start": {
+          "line": 17,
+          "column": 27
+        },
+        "end": {
+          "line": 26,
+          "column": 2
+        }
+      },
+      "9": {
+        "start": {
+          "line": 18,
+          "column": 2
+        },
+        "end": {
+          "line": 25,
+          "column": 3
+        }
+      },
+      "10": {
+        "start": {
+          "line": 19,
+          "column": 3
+        },
+        "end": {
+          "line": 22,
+          "column": 6
+        }
+      },
+      "11": {
+        "start": {
+          "line": 24,
+          "column": 3
+        },
+        "end": {
+          "line": 24,
+          "column": 26
+        }
+      },
+      "12": {
+        "start": {
+          "line": 24,
+          "column": 19
+        },
+        "end": {
+          "line": 24,
+          "column": 24
+        }
+      },
+      "13": {
+        "start": {
+          "line": 27,
+          "column": 1
+        },
+        "end": {
+          "line": 102,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Counter",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 31
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 78
+          },
+          "end": {
+            "line": 103,
+            "column": 1
+          }
+        },
+        "line": 5
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 28
+          },
+          "end": {
+            "line": 6,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 34
+          },
+          "end": {
+            "line": 16,
+            "column": 2
+          }
+        },
+        "line": 6
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 14,
+            "column": 12
+          },
+          "end": {
+            "line": 14,
+            "column": 13
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 14,
+            "column": 19
+          },
+          "end": {
+            "line": 14,
+            "column": 24
+          }
+        },
+        "line": 14
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 17,
+            "column": 27
+          },
+          "end": {
+            "line": 17,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 17,
+            "column": 33
+          },
+          "end": {
+            "line": 26,
+            "column": 2
+          }
+        },
+        "line": 17
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 24,
+            "column": 12
+          },
+          "end": {
+            "line": 24,
+            "column": 13
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 24,
+            "column": 19
+          },
+          "end": {
+            "line": 24,
+            "column": 24
+          }
+        },
+        "line": 24
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 34
+          },
+          "end": {
+            "line": 5,
+            "column": 43
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 5,
+              "column": 42
+            },
+            "end": {
+              "line": 5,
+              "column": 43
+            }
+          }
+        ],
+        "line": 5
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 2
+          },
+          "end": {
+            "line": 7,
+            "column": 25
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 7,
+              "column": 2
+            },
+            "end": {
+              "line": 7,
+              "column": 25
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 7
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 2
+          },
+          "end": {
+            "line": 15,
+            "column": 3
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 8,
+              "column": 2
+            },
+            "end": {
+              "line": 15,
+              "column": 3
+            }
+          },
+          {
+            "start": {
+              "line": 13,
+              "column": 9
+            },
+            "end": {
+              "line": 15,
+              "column": 3
+            }
+          }
+        ],
+        "line": 8
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 18,
+            "column": 2
+          },
+          "end": {
+            "line": 25,
+            "column": 3
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 18,
+              "column": 2
+            },
+            "end": {
+              "line": 25,
+              "column": 3
+            }
+          },
+          {
+            "start": {
+              "line": 23,
+              "column": 9
+            },
+            "end": {
+              "line": 25,
+              "column": 3
+            }
+          }
+        ],
+        "line": 18
+      }
+    },
+    "s": {
+      "0": 634,
+      "1": 2383,
+      "2": 210,
+      "3": 0,
+      "4": 210,
+      "5": 0,
+      "6": 210,
+      "7": 210,
+      "8": 2383,
+      "9": 252,
+      "10": 0,
+      "11": 252,
+      "12": 252,
+      "13": 2383
+    },
+    "f": {
+      "0": 2383,
+      "1": 210,
+      "2": 210,
+      "3": 252,
+      "4": 252
+    },
+    "b": {
+      "0": [0],
+      "1": [0, 210],
+      "2": [0, 210],
+      "3": [0, 252]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,eAAe;AAEtB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,QAAQ,EAAE,QAAQ,GAAG,UAAU,UAAU,aAAa;CAC5E,MAAM,2BAA2B;EAC/B,IAAI,SAAS,GAAG;EAEhB,IAAI,UAAU;GACZ,SAAS;IAAE,MAAM;IAAiB,SAAS;GAAU,CAAC;EACxD,OAAO;GACL,UAAU,MAAM,IAAI,CAAC;EACvB;CACF;CAEA,MAAM,0BAA0B;EAC9B,IAAI,UAAU;GACZ,SAAS;IAAE,MAAM;IAAiB,SAAS;GAAU,CAAC;EACxD,OAAO;GACL,UAAU,MAAM,IAAI,CAAC;EACvB;CACF;CAEA,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB;GACE,wBAAC,UAAD;IAAQ,WAAW,OAAO;IAAO,SAAS;cACxC,wBAAC,OAAD;KACE,OAAM;KACN,QAAO;KACP,SAAQ;KACR,MAAK;KACL,OAAM;eAEN,wBAAC,QAAD;MAAM,GAAE;MAAoB,aAAY;MAAI,eAAc;MAAQ,QAAO;KAAW;;;;;IACjF;;;;;GACC;;;;;GAER,wBAAC,WAAD;IAAW,KAAK;IAAO,QAAQ;IAAM,SAAS;GAAoB;;;;;GAElE,wBAAC,UAAD;IAAQ,WAAW,OAAO;IAAM,SAAS;cACvC,wBAAC,OAAD;KACE,OAAM;KACN,QAAO;KACP,SAAQ;KACR,MAAK;KACL,OAAM;eAEN,wBAAC,QAAD;MACE,GAAE;MACF,aAAY;MACZ,eAAc;MACd,QAAO;KACR;;;;;IACE;;;;;GACC;;;;;EACL;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Counter/Counter.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "fa5b18c2ecb285f523c50ed732672ff7d233c5b4"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AddToCard/AddToCart.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AddToCard/AddToCart.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 7,
+          "column": 19
+        },
+        "end": {
+          "line": 7,
+          "column": 109
+        }
+      },
+      "1": {
+        "start": {
+          "line": 10,
+          "column": 16
+        },
+        "end": {
+          "line": 10,
+          "column": 27
+        }
+      },
+      "2": {
+        "start": {
+          "line": 11,
+          "column": 22
+        },
+        "end": {
+          "line": 11,
+          "column": 39
+        }
+      },
+      "3": {
+        "start": {
+          "line": 12,
+          "column": 27
+        },
+        "end": {
+          "line": 12,
+          "column": 38
+        }
+      },
+      "4": {
+        "start": {
+          "line": 13,
+          "column": 1
+        },
+        "end": {
+          "line": 45,
+          "column": 10
+        }
+      },
+      "5": {
+        "start": {
+          "line": 28,
+          "column": 18
+        },
+        "end": {
+          "line": 34,
+          "column": 5
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "AddToCart",
+        "decl": {
+          "start": {
+            "line": 9,
+            "column": 24
+          },
+          "end": {
+            "line": 9,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 36
+          },
+          "end": {
+            "line": 46,
+            "column": 1
+          }
+        },
+        "line": 9
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 28,
+            "column": 12
+          },
+          "end": {
+            "line": 28,
+            "column": 13
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 28,
+            "column": 18
+          },
+          "end": {
+            "line": 34,
+            "column": 5
+          }
+        },
+        "line": 28
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 340,
+      "1": 1165,
+      "2": 1165,
+      "3": 1165,
+      "4": 1165,
+      "5": 312
+    },
+    "f": {
+      "0": 1165,
+      "1": 312
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,gBAAgB;AACzB,SAAS,iBAAiB;AAE1B,OAAO,YAAY;AACnB,OAAO,aAAa;AAEpB,SAAS,uBAAuB;AAEhC,OAAO,YAAY;;;AAEnB,eAAe,SAAS,YAAY;CAClC,MAAM,EAAE,OAAO,UAAU;CACzB,MAAM,EAAE,aAAa,gBAAgB;CAErC,MAAM,CAAC,OAAO,YAAY,SAAS,CAAC;CAEpC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,SAAD;GAAgB;GAAiB;EAAW;;;;YAC5C,wBAAC,QAAD;GACE,OAAO;IAAE,iBAAiB;IAAgB,OAAO;GAAe;GAChE,WAAW,OAAO;GAClB,eAAe,SAAS;IAAE,MAAM;IAAgB,SAAS;KAAE,IAAI,OAAO,EAAE;KAAG;IAAM;GAAE,CAAC;aACrF;EAEO;;;;UACL;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AddToCard/AddToCart.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "f9e9f0900e05870e0d484c5a984a9fa2d113c425"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ArrowsNavigate/Arrow.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ArrowsNavigate/Arrow.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 110
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 34,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Arrow",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 59
+          },
+          "end": {
+            "line": 35,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 41
+          },
+          "end": {
+            "line": 4,
+            "column": 55
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 4,
+              "column": 53
+            },
+            "end": {
+              "line": 4,
+              "column": 55
+            }
+          }
+        ],
+        "line": 4
+      }
+    },
+    "s": {
+      "0": 172,
+      "1": 394
+    },
+    "f": {
+      "0": 394
+    },
+    "b": {
+      "0": [254]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,MAAM,EAAE,SAAS,YAAY,MAAM;CACzD,OACE,wBAAC,UAAD;EAAQ,WAAW,GAAG,OAAO,MAAM,GAAG;EAAsB;YAC1D,wBAAC,OAAD;GACE,OAAM;GACN,QAAO;GACP,SAAQ;GACR,MAAK;GACL,OAAM;aAEN,wBAAC,QAAD;IACE,GAAE;IACF,QAAO;IACP,aAAY;IACZ,eAAc;IACd,gBAAe;GAChB;;;;;EACE;;;;;CACC;;;;;AAEZ",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ArrowsNavigate/Arrow.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "b47dd12994419cb9de5bedc4c596b25cac8bcfe3"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AuthLink/AuthLink.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AuthLink/AuthLink.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 107
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 1
+        },
+        "end": {
+          "line": 41,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "AuthLink",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 35
+          },
+          "end": {
+            "line": 42,
+            "column": 1
+          }
+        },
+        "line": 5
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 180,
+      "1": 414
+    },
+    "f": {
+      "0": 414
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,YAAY;AAErB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,WAAW;CACjC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,MAAD;GAAM,IAAG;aACP,wBAAC,OAAD;IAAK,SAAQ;IAAY,MAAK;IAAe,OAAM;cACjD,wBAAC,QAAD,EAAM,GAAE,8KAA+K;;;;;GACpL;;;;;EACD;;;;YAEN,wBAAC,MAAD;GAAM,IAAG;GAAS,WAAW,OAAO;aAAM;EAEpC;;;;UACH;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AuthLink/AuthLink.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "15cbba1970dd6ae2decd719bed028f4444281ba5"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Bag/Bag.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Bag/Bag.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 4,
+          "column": 19
+        },
+        "end": {
+          "line": 4,
+          "column": 97
+        }
+      },
+      "1": {
+        "start": {
+          "line": 7,
+          "column": 24
+        },
+        "end": {
+          "line": 7,
+          "column": 41
+        }
+      },
+      "2": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 80,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Bag",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 24
+          },
+          "end": {
+            "line": 6,
+            "column": 27
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 56
+          },
+          "end": {
+            "line": 81,
+            "column": 1
+          }
+        },
+        "line": 6
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 30
+          },
+          "end": {
+            "line": 6,
+            "column": 41
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 6,
+              "column": 37
+            },
+            "end": {
+              "line": 6,
+              "column": 41
+            }
+          }
+        ],
+        "line": 6
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 12,
+            "column": 3
+          },
+          "end": {
+            "line": 57,
+            "column": 11
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 12,
+              "column": 3
+            },
+            "end": {
+              "line": 12,
+              "column": 7
+            }
+          },
+          {
+            "start": {
+              "line": 12,
+              "column": 27
+            },
+            "end": {
+              "line": 57,
+              "column": 11
+            }
+          }
+        ],
+        "line": 12
+      }
+    },
+    "s": {
+      "0": 193,
+      "1": 534,
+      "2": 516
+    },
+    "f": {
+      "0": 534
+    },
+    "b": {
+      "0": [435],
+      "1": [516, 417]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,YAAY;AAErB,SAAS,uBAAuB;AAEhC,OAAO,YAAY;;;AAEnB,eAAe,SAAS,IAAI,EAAE,OAAO,MAAM,aAAa;CACtD,MAAM,EAAE,eAAe,gBAAgB;CAEvC,OACE,wBAAC,MAAD;EAAM,IAAG;EAAQ,WAAW,OAAO;YAAnC;GACG,QACC,wBAAC,OAAD;IACE,OAAM;IACN,QAAO;IACP,SAAQ;IACR,MAAK;IACL,OAAM;cALR;KAOE,wBAAC,QAAD;MACE,GAAE;MACF,QAAO;MACP,aAAY;MACZ,eAAc;MACd,gBAAe;KAChB;;;;;KACD,wBAAC,QAAD;MACE,GAAE;MACF,QAAO;MACP,aAAY;MACZ,eAAc;MACd,gBAAe;KAChB;;;;;KACD,wBAAC,QAAD;MACE,GAAE;MACF,QAAO;MACP,aAAY;MACZ,eAAc;MACd,gBAAe;KAChB;;;;;IACE;;;;;;GAGP,wBAAC,KAAD;IAAG,WAAW;cAAW;GAAO;;;;;GAEhC,wBAAC,QAAD;IAAM;IAAE;IAAW;GAAO;;;;;EACtB;;;;;;AAEV",
+      "names": [],
+      "sources": ["C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Bag/Bag.jsx"],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "b79e0c0e42b914512ace770dc33eaf7c9460da75"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Loader/Loader.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Loader/Loader.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 103
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 9,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Loader",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 33
+          },
+          "end": {
+            "line": 10,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 369,
+      "1": 1102
+    },
+    "f": {
+      "0": 1102
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,SAAS;CAC/B,OAAO,wBAAC,QAAD,EAAM,WAAW,OAAO,OAAc;;;;;AAC/C",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Loader/Loader.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "f4eb813be89c1fc547617870b3d2ed0444997fd1"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetch.js": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetch.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 25
+        },
+        "end": {
+          "line": 3,
+          "column": 39
+        }
+      },
+      "1": {
+        "start": {
+          "line": 4,
+          "column": 31
+        },
+        "end": {
+          "line": 4,
+          "column": 46
+        }
+      },
+      "2": {
+        "start": {
+          "line": 5,
+          "column": 27
+        },
+        "end": {
+          "line": 5,
+          "column": 42
+        }
+      },
+      "3": {
+        "start": {
+          "line": 6,
+          "column": 1
+        },
+        "end": {
+          "line": 25,
+          "column": 11
+        }
+      },
+      "4": {
+        "start": {
+          "line": 7,
+          "column": 18
+        },
+        "end": {
+          "line": 23,
+          "column": 3
+        }
+      },
+      "5": {
+        "start": {
+          "line": 8,
+          "column": 3
+        },
+        "end": {
+          "line": 22,
+          "column": 4
+        }
+      },
+      "6": {
+        "start": {
+          "line": 9,
+          "column": 4
+        },
+        "end": {
+          "line": 9,
+          "column": 21
+        }
+      },
+      "7": {
+        "start": {
+          "line": 10,
+          "column": 4
+        },
+        "end": {
+          "line": 10,
+          "column": 20
+        }
+      },
+      "8": {
+        "start": {
+          "line": 11,
+          "column": 16
+        },
+        "end": {
+          "line": 11,
+          "column": 32
+        }
+      },
+      "9": {
+        "start": {
+          "line": 12,
+          "column": 4
+        },
+        "end": {
+          "line": 14,
+          "column": 5
+        }
+      },
+      "10": {
+        "start": {
+          "line": 13,
+          "column": 5
+        },
+        "end": {
+          "line": 13,
+          "column": 59
+        }
+      },
+      "11": {
+        "start": {
+          "line": 15,
+          "column": 19
+        },
+        "end": {
+          "line": 15,
+          "column": 35
+        }
+      },
+      "12": {
+        "start": {
+          "line": 16,
+          "column": 4
+        },
+        "end": {
+          "line": 16,
+          "column": 20
+        }
+      },
+      "13": {
+        "start": {
+          "line": 18,
+          "column": 4
+        },
+        "end": {
+          "line": 18,
+          "column": 19
+        }
+      },
+      "14": {
+        "start": {
+          "line": 19,
+          "column": 4
+        },
+        "end": {
+          "line": 19,
+          "column": 27
+        }
+      },
+      "15": {
+        "start": {
+          "line": 21,
+          "column": 4
+        },
+        "end": {
+          "line": 21,
+          "column": 22
+        }
+      },
+      "16": {
+        "start": {
+          "line": 24,
+          "column": 2
+        },
+        "end": {
+          "line": 24,
+          "column": 15
+        }
+      },
+      "17": {
+        "start": {
+          "line": 26,
+          "column": 1
+        },
+        "end": {
+          "line": 30,
+          "column": 3
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "useFetch",
+        "decl": {
+          "start": {
+            "line": 2,
+            "column": 24
+          },
+          "end": {
+            "line": 2,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 2,
+            "column": 38
+          },
+          "end": {
+            "line": 31,
+            "column": 1
+          }
+        },
+        "line": 2
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 11
+          },
+          "end": {
+            "line": 6,
+            "column": 12
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 17
+          },
+          "end": {
+            "line": 25,
+            "column": 2
+          }
+        },
+        "line": 6
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 18
+          },
+          "end": {
+            "line": 7,
+            "column": 19
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 33
+          },
+          "end": {
+            "line": 23,
+            "column": 3
+          }
+        },
+        "line": 7
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 12,
+            "column": 4
+          },
+          "end": {
+            "line": 14,
+            "column": 5
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 12,
+              "column": 4
+            },
+            "end": {
+              "line": 14,
+              "column": 5
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 12
+      }
+    },
+    "s": {
+      "0": 3065,
+      "1": 3063,
+      "2": 3063,
+      "3": 3063,
+      "4": 1048,
+      "5": 1048,
+      "6": 1048,
+      "7": 1048,
+      "8": 1048,
+      "9": 967,
+      "10": 0,
+      "11": 967,
+      "12": 933,
+      "13": 0,
+      "14": 0,
+      "15": 933,
+      "16": 1048,
+      "17": 3063
+    },
+    "f": {
+      "0": 3065,
+      "1": 1048,
+      "2": 1048
+    },
+    "b": {
+      "0": [0, 967]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,UAAU,iBAAiB;AAEpC,eAAe,SAAS,SAAS,KAAK;CACpC,MAAM,CAAC,MAAM,WAAW,SAAS,IAAI;CACrC,MAAM,CAAC,SAAS,cAAc,SAAS,KAAK;CAC5C,MAAM,CAAC,OAAO,YAAY,SAAS,KAAK;CAExC,gBAAgB;EACd,MAAM,UAAU,OAAO,QAAQ;GAC7B,IAAI;IACF,WAAW,IAAI;IACf,SAAS,KAAK;IAEd,MAAM,MAAM,MAAM,MAAM,GAAG;IAE3B,IAAI,CAAC,IAAI,IAAI;KACX,MAAM,IAAI,MAAM,oCAAoC;IACtD;IAEA,MAAM,SAAS,MAAM,IAAI,KAAK;IAE9B,QAAQ,MAAM;GAChB,SAAS,GAAG;IACV,SAAS,IAAI;IACb,QAAQ,IAAI,EAAE,OAAO;GACvB,UAAU;IACR,WAAW,KAAK;GAClB;EACF;EAEA,QAAQ,GAAG;CACb,GAAG,CAAC,GAAG,CAAC;CAER,OAAO;EAAC;EAAM;EAAS;CAAK;AAC9B",
+      "names": [],
+      "sources": ["C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetch.js"],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "9f6663d95f8678ea23314b6ccd3069b1a91ac1b3"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/CardDetails/CardDetails.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/CardDetails/CardDetails.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 6,
+          "column": 19
+        },
+        "end": {
+          "line": 6,
+          "column": 113
+        }
+      },
+      "1": {
+        "start": {
+          "line": 9,
+          "column": 16
+        },
+        "end": {
+          "line": 9,
+          "column": 27
+        }
+      },
+      "2": {
+        "start": {
+          "line": 10,
+          "column": 32
+        },
+        "end": {
+          "line": 10,
+          "column": 80
+        }
+      },
+      "3": {
+        "start": {
+          "line": 11,
+          "column": 1
+        },
+        "end": {
+          "line": 131,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "CardDetails",
+        "decl": {
+          "start": {
+            "line": 8,
+            "column": 24
+          },
+          "end": {
+            "line": 8,
+            "column": 35
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 38
+          },
+          "end": {
+            "line": 132,
+            "column": 1
+          }
+        },
+        "line": 8
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 13
+          },
+          "end": {
+            "line": 17,
+            "column": 10
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 13,
+              "column": 13
+            },
+            "end": {
+              "line": 13,
+              "column": 20
+            }
+          },
+          {
+            "start": {
+              "line": 13,
+              "column": 40
+            },
+            "end": {
+              "line": 17,
+              "column": 10
+            }
+          }
+        ],
+        "line": 13
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 17,
+            "column": 12
+          },
+          "end": {
+            "line": 126,
+            "column": 10
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 17,
+              "column": 12
+            },
+            "end": {
+              "line": 17,
+              "column": 16
+            }
+          },
+          {
+            "start": {
+              "line": 17,
+              "column": 20
+            },
+            "end": {
+              "line": 17,
+              "column": 28
+            }
+          },
+          {
+            "start": {
+              "line": 17,
+              "column": 48
+            },
+            "end": {
+              "line": 126,
+              "column": 10
+            }
+          }
+        ],
+        "line": 17
+      }
+    },
+    "s": {
+      "0": 160,
+      "1": 1344,
+      "2": 1344,
+      "3": 1344
+    },
+    "f": {
+      "0": 1344
+    },
+    "b": {
+      "0": [1344, 448],
+      "1": [1344, 448, 448]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,iBAAiB;AAE1B,OAAO,YAAY;AACnB,OAAO,eAAe;AAEtB,OAAO,cAAc;AAErB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,cAAc;CACpC,MAAM,EAAE,OAAO,UAAU;CAEzB,MAAM,CAAC,MAAM,SAAS,SAAS,SAAS,kCAAkC,IAAI;CAE9E,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACG,WAAW,wBAAC,QAAD,CAAS;;;;YAEpB,QAAQ,CAAC,WACR,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB,CACE,wBAAC,OAAD;IAAK,KAAK,GAAG,KAAK;IAAS,KAAK,KAAK;IAAM,WAAW,OAAO;GAAM;;;;aAEnE,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB;KACE,wBAAC,MAAD;MAAI,WAAW,OAAO;gBAAO,KAAK;KAAS;;;;;KAC3C,wBAAC,KAAD;MAAG,WAAW,OAAO;gBAArB,CAA4B,KAAE,KAAK,KAAS;;;;;;KAC5C,wBAAC,OAAD;MAAK,WAAW,OAAO;gBAAvB;OACE,wBAAC,UAAD;QAAQ,WAAW,GAAG,OAAO;kBAAO;OAAmB;;;;;OACvD,wBAAC,UAAD;QAAQ,WAAW,GAAG,OAAO,IAAI,GAAG,OAAO;kBAAU;OAAe;;;;;OACpE,wBAAC,UAAD;QAAQ,WAAW,GAAG,OAAO,IAAI,GAAG,OAAO;kBAAU;OAAgB;;;;;MAClE;;;;;;KACL,wBAAC,KAAD;MAAG,WAAW,OAAO;gBAAS;KAI3B;;;;;KACH,wBAAC,OAAD;MAAK,WAAW,OAAO;gBAAvB,CACE,wBAAC,KAAD,aAAG,UACK,wBAAC,UAAD,YAAS,KAAK,KAAa;;;;cAChC;;;;gBACH,wBAAC,KAAD,aAAG,WACM,wBAAC,UAAD,YAAS,KAAK,MAAc;;;;cAClC;;;;cACA;;;;;;KACL,wBAAC,WAAD,CAAY;;;;;IACT;;;;;WACF;;;;;UAEJ;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/CardDetails/CardDetails.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "06ff9e436f4be62a5fbbc909321b8dc0bac59fe2"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/LastViewedContext.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/LastViewedContext.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 105
+        }
+      },
+      "1": {
+        "start": {
+          "line": 4,
+          "column": 26
+        },
+        "end": {
+          "line": 4,
+          "column": 41
+        }
+      },
+      "2": {
+        "start": {
+          "line": 6,
+          "column": 47
+        },
+        "end": {
+          "line": 6,
+          "column": 59
+        }
+      },
+      "3": {
+        "start": {
+          "line": 7,
+          "column": 33
+        },
+        "end": {
+          "line": 9,
+          "column": 2
+        }
+      },
+      "4": {
+        "start": {
+          "line": 8,
+          "column": 2
+        },
+        "end": {
+          "line": 8,
+          "column": 92
+        }
+      },
+      "5": {
+        "start": {
+          "line": 8,
+          "column": 32
+        },
+        "end": {
+          "line": 8,
+          "column": 90
+        }
+      },
+      "6": {
+        "start": {
+          "line": 8,
+          "column": 61
+        },
+        "end": {
+          "line": 8,
+          "column": 74
+        }
+      },
+      "7": {
+        "start": {
+          "line": 10,
+          "column": 1
+        },
+        "end": {
+          "line": 20,
+          "column": 10
+        }
+      },
+      "8": {
+        "start": {
+          "line": 22,
+          "column": 22
+        },
+        "end": {
+          "line": 26,
+          "column": 1
+        }
+      },
+      "9": {
+        "start": {
+          "line": 23,
+          "column": 17
+        },
+        "end": {
+          "line": 23,
+          "column": 46
+        }
+      },
+      "10": {
+        "start": {
+          "line": 24,
+          "column": 1
+        },
+        "end": {
+          "line": 24,
+          "column": 100
+        }
+      },
+      "11": {
+        "start": {
+          "line": 24,
+          "column": 28
+        },
+        "end": {
+          "line": 24,
+          "column": 100
+        }
+      },
+      "12": {
+        "start": {
+          "line": 25,
+          "column": 1
+        },
+        "end": {
+          "line": 25,
+          "column": 16
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "LastViewedProvider",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 9
+          },
+          "end": {
+            "line": 5,
+            "column": 27
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 42
+          },
+          "end": {
+            "line": 21,
+            "column": 1
+          }
+        },
+        "line": 5
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 33
+          },
+          "end": {
+            "line": 7,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 41
+          },
+          "end": {
+            "line": 9,
+            "column": 2
+          }
+        },
+        "line": 7
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 8,
+            "column": 21
+          },
+          "end": {
+            "line": 8,
+            "column": 22
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 32
+          },
+          "end": {
+            "line": 8,
+            "column": 90
+          }
+        },
+        "line": 8
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 8,
+            "column": 49
+          },
+          "end": {
+            "line": 8,
+            "column": 50
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 61
+          },
+          "end": {
+            "line": 8,
+            "column": 74
+          }
+        },
+        "line": 8
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 22,
+            "column": 22
+          },
+          "end": {
+            "line": 22,
+            "column": 23
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 22,
+            "column": 28
+          },
+          "end": {
+            "line": 26,
+            "column": 1
+          }
+        },
+        "line": 22
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 24,
+            "column": 1
+          },
+          "end": {
+            "line": 24,
+            "column": 100
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 24,
+              "column": 1
+            },
+            "end": {
+              "line": 24,
+              "column": 100
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 24
+      }
+    },
+    "s": {
+      "0": 209,
+      "1": 209,
+      "2": 780,
+      "3": 780,
+      "4": 140,
+      "5": 140,
+      "6": 0,
+      "7": 780,
+      "8": 209,
+      "9": 1763,
+      "10": 1763,
+      "11": 42,
+      "12": 1721
+    },
+    "f": {
+      "0": 780,
+      "1": 140,
+      "2": 140,
+      "3": 0,
+      "4": 1763
+    },
+    "b": {
+      "0": [42, 1721]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,eAAe,YAAY,gBAAgB;;;AAEpD,MAAM,oBAAoB,cAAc;AAExC,SAAS,mBAAmB,EAAE,YAAY;CACxC,MAAM,CAAC,iBAAiB,sBAAsB,SAAS,CAAC,CAAC;CAEzD,MAAM,2BAA2B,OAAO;EACtC,oBAAoB,UAAU,CAAC,GAAG,MAAM,QAAQ,WAAW,WAAW,EAAE,GAAG,EAAE,CAAC,CAAC,MAAM,CAAC,CAAC,CAAC;CAC1F;CAEA,OACE,wBAAC,kBAAkB,UAAnB;EAA4B,OAAO;GAAE;GAAiB;EAAwB;EAC3E;CACyB;;;;;AAEhC;AAEA,MAAM,sBAAsB;CAC1B,MAAM,UAAU,WAAW,iBAAiB;CAC5C,IAAI,YAAY,WACd,MAAM,IAAI,MAAM,sDAAsD;CACxE,OAAO;AACT;AAEA,SAAS,oBAAoB",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/LastViewedContext.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "ea6489ec05b6fdccb8b213522af5d2013948cd68"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Comfort/Comfort.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Comfort/Comfort.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 7,
+          "column": 19
+        },
+        "end": {
+          "line": 7,
+          "column": 105
+        }
+      },
+      "1": {
+        "start": {
+          "line": 9,
+          "column": 21
+        },
+        "end": {
+          "line": 9,
+          "column": 23
+        }
+      },
+      "2": {
+        "start": {
+          "line": 11,
+          "column": 18
+        },
+        "end": {
+          "line": 11,
+          "column": 31
+        }
+      },
+      "3": {
+        "start": {
+          "line": 12,
+          "column": 37
+        },
+        "end": {
+          "line": 12,
+          "column": 52
+        }
+      },
+      "4": {
+        "start": {
+          "line": 13,
+          "column": 32
+        },
+        "end": {
+          "line": 13,
+          "column": 90
+        }
+      },
+      "5": {
+        "start": {
+          "line": 14,
+          "column": 1
+        },
+        "end": {
+          "line": 172,
+          "column": 10
+        }
+      },
+      "6": {
+        "start": {
+          "line": 66,
+          "column": 19
+        },
+        "end": {
+          "line": 66,
+          "column": 56
+        }
+      },
+      "7": {
+        "start": {
+          "line": 143,
+          "column": 8
+        },
+        "end": {
+          "line": 143,
+          "column": 46
+        }
+      },
+      "8": {
+        "start": {
+          "line": 144,
+          "column": 8
+        },
+        "end": {
+          "line": 144,
+          "column": 42
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Comfort",
+        "decl": {
+          "start": {
+            "line": 10,
+            "column": 24
+          },
+          "end": {
+            "line": 10,
+            "column": 31
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 10,
+            "column": 34
+          },
+          "end": {
+            "line": 173,
+            "column": 1
+          }
+        },
+        "line": 10
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 66,
+            "column": 13
+          },
+          "end": {
+            "line": 66,
+            "column": 14
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 66,
+            "column": 19
+          },
+          "end": {
+            "line": 66,
+            "column": 56
+          }
+        },
+        "line": 66
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 142,
+            "column": 16
+          },
+          "end": {
+            "line": 142,
+            "column": 17
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 142,
+            "column": 22
+          },
+          "end": {
+            "line": 145,
+            "column": 8
+          }
+        },
+        "line": 142
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 67,
+            "column": 15
+          },
+          "end": {
+            "line": 71,
+            "column": 12
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 67,
+              "column": 15
+            },
+            "end": {
+              "line": 67,
+              "column": 22
+            }
+          },
+          {
+            "start": {
+              "line": 67,
+              "column": 42
+            },
+            "end": {
+              "line": 71,
+              "column": 12
+            }
+          }
+        ],
+        "line": 67
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 71,
+            "column": 14
+          },
+          "end": {
+            "line": 79,
+            "column": 12
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 71,
+              "column": 14
+            },
+            "end": {
+              "line": 71,
+              "column": 18
+            }
+          },
+          {
+            "start": {
+              "line": 71,
+              "column": 38
+            },
+            "end": {
+              "line": 79,
+              "column": 12
+            }
+          }
+        ],
+        "line": 71
+      }
+    },
+    "s": {
+      "0": 174,
+      "1": 174,
+      "2": 1649,
+      "3": 1643,
+      "4": 1603,
+      "5": 1603,
+      "6": 84,
+      "7": 56,
+      "8": 56
+    },
+    "f": {
+      "0": 1649,
+      "1": 84,
+      "2": 56
+    },
+    "b": {
+      "0": [1603, 614],
+      "1": [1603, 429]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,MAAM,mBAAmB;AAElC,OAAO,YAAY;AACnB,OAAO,YAAY;AAEnB,OAAO,cAAc;AAErB,SAAS,qBAAqB;AAE9B,OAAO,YAAY;;;AAEnB,MAAM,eAAe;AAErB,eAAe,SAAS,UAAU;CAChC,MAAM,WAAW,YAAY;CAC7B,MAAM,EAAE,4BAA4B,cAAc;CAElD,MAAM,CAAC,MAAM,SAAS,SAAS,SAAS,kCAAkC,cAAc;CAExF,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB,CACE,wBAAC,MAAD;IAAI,WAAW,OAAO;cAAtB;KACE,wBAAC,QAAD,YAAM,iBAAoB;;;;;KAAC;KAAC,wBAAC,QAAD,YAAM,UAAa;;;;;IAC7C;;;;;aACJ,wBAAC,KAAD;IAAG,WAAW,OAAO;cAArB;KACE,wBAAC,QAAD,YAAM,mEAAsE;;;;;KAAE;KAC9E,wBAAC,QAAD,YAAM,iDAAoD;;;;;IACzD;;;;;WACA;;;;;YAEL,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB,CACE,wBAAC,MAAD;IACE,IAAI,SAAS;IACb,WAAW,OAAO;IAClB,eAAe,wBAAwB,YAAY;cAHrD,CAKG,WAAW,wBAAC,QAAD,CAAS;;;;cACpB,QAAQ,wBAAC,OAAD;KAAK,KAAK,KAAK;KAAO,KAAK,KAAK;KAAM,WAAW,OAAO;IAAM;;;;YACnE;;;;;aAEN,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB;KACE,wBAAC,MAAD;MAAI,WAAW,OAAO;gBAAW,MAAM;KAAS;;;;;KAChD,wBAAC,OAAD;MAAK,WAAW,OAAO;gBAAvB;OACE,wBAAC,QAAD,YAAM,yCAA4C;;;;;OAAE;OACpD,wBAAC,QAAD,YAAM,sCAAyC;;;;;MAC5C;;;;;;KACL,wBAAC,OAAD;MAAK,WAAW,OAAO;gBAAvB;OACE,wBAAC,QAAD,YAAM,kFAEA;;;;;OAAE;OACR,wBAAC,QAAD,YAAM,4CAA+C;;;;;MAClD;;;;;;KACL,wBAAC,OAAD;MAAK,WAAW,OAAO;gBACrB,wBAAC,QAAD;OACE,OAAO;QAAE,iBAAiB;QAAgB,OAAO;OAAe;OAChE,eAAe;QACb,wBAAwB,YAAY;QACpC,SAAS,SAAS,cAAc;OAClC;iBACD;MAEO;;;;;KACL;;;;;IACF;;;;;WACF;;;;;UACF;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Comfort/Comfort.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "11debebea2efce223d97bf9dcefbf0a9fb7e766d"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ContactsBlock/ContactsBlock.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ContactsBlock/ContactsBlock.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 117
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 75,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "ContactsBlock",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 37
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 78
+          },
+          "end": {
+            "line": 76,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 275,
+      "1": 1162
+    },
+    "f": {
+      "0": 1162
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,cAAc,EAAE,OAAO,aAAa,SAAS,SAAS;CAC5E,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,MAAD;GAAI,WAAW,OAAO;aAAQ;EAAU;;;;YAExC,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB;IACE,wBAAC,OAAD;KAAK,WAAW,OAAO;eACrB,wBAAC,KAAD,aAAG,kBACa,wBAAC,UAAD,YAAS,YAAoB;;;;aAC1C;;;;;IACA;;;;;IAEL,wBAAC,OAAD;KAAK,WAAW,OAAO;eACrB,wBAAC,KAAD,aAAG,aACQ,wBAAC,UAAD,YAAS,QAAgB;;;;aACjC;;;;;IACA;;;;;IAEL,wBAAC,OAAD;KAAK,WAAW,OAAO;eACrB,wBAAC,KAAD,aAAG,WACM,wBAAC,UAAD,YAAS,MAAc;;;;aAC7B;;;;;IACA;;;;;GACF;;;;;UACF;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ContactsBlock/ContactsBlock.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "4fe6ed02c260f940dfead9f7be7617c3c0794a4e"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Contacts/Contacts.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Contacts/Contacts.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 4,
+          "column": 19
+        },
+        "end": {
+          "line": 4,
+          "column": 107
+        }
+      },
+      "1": {
+        "start": {
+          "line": 7,
+          "column": 1
+        },
+        "end": {
+          "line": 61,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Contacts",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 24
+          },
+          "end": {
+            "line": 6,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 35
+          },
+          "end": {
+            "line": 62,
+            "column": 1
+          }
+        },
+        "line": 6
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 140,
+      "1": 392
+    },
+    "f": {
+      "0": 392
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,mBAAmB;AAE1B,OAAO,SAAS;AAEhB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,WAAW;CACjC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,MAAD;GAAI,WAAW,OAAO;aAAO;EAAY;;;;YAEzC,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB,CACE,wBAAC,OAAD;IAAK,KAAK;IAAK,KAAI;IAAM,WAAW,OAAO;GAAM;;;;aAEjD,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB,CACE,wBAAC,eAAD;KACE,OAAM;KACN,aAAY;KACZ,SAAQ;KACR,OAAM;IACP;;;;cAED,wBAAC,eAAD;KACE,OAAM;KACN,aAAY;KACZ,SAAQ;KACR,OAAM;IACP;;;;YACE;;;;;WACF;;;;;UACF;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Contacts/Contacts.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "a7ce35fa7061fc65e550a45bc0a35cceb2d9dcfa"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Input/Input.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Input/Input.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 101
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 19,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Input",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 67
+          },
+          "end": {
+            "line": 20,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 45
+          },
+          "end": {
+            "line": 4,
+            "column": 63
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 4,
+              "column": 58
+            },
+            "end": {
+              "line": 4,
+              "column": 63
+            }
+          }
+        ],
+        "line": 4
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 34
+          },
+          "end": {
+            "line": 6,
+            "column": 63
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 6,
+              "column": 47
+            },
+            "end": {
+              "line": 6,
+              "column": 58
+            }
+          },
+          {
+            "start": {
+              "line": 6,
+              "column": 61
+            },
+            "end": {
+              "line": 6,
+              "column": 63
+            }
+          }
+        ],
+        "line": 6
+      }
+    },
+    "s": {
+      "0": 169,
+      "1": 416
+    },
+    "f": {
+      "0": 416
+    },
+    "b": {
+      "0": [416],
+      "1": [0, 416]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,MAAM,EAAE,aAAa,aAAa,SAAS;CACjE,OACE,wBAAC,OAAD;EAAK,WAAW,GAAG,OAAO,QAAQ,GAAG,aAAa,OAAO,OAAO;YAC9D,wBAAC,SAAD;GAAO,MAAK;GAAoB;EAAc;;;;;CAC3C;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Input/Input.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "47c6a5b1aea1dee52a51939ba64013e3b8cc7acb"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Form/Form.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Form/Form.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 4,
+          "column": 19
+        },
+        "end": {
+          "line": 4,
+          "column": 99
+        }
+      },
+      "1": {
+        "start": {
+          "line": 7,
+          "column": 1
+        },
+        "end": {
+          "line": 28,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Form",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 24
+          },
+          "end": {
+            "line": 6,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 31
+          },
+          "end": {
+            "line": 29,
+            "column": 1
+          }
+        },
+        "line": 6
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 104,
+      "1": 234
+    },
+    "f": {
+      "0": 234
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;AAEnB,OAAO,WAAW;AAClB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,OAAO;CAC7B,OACE,wBAAC,QAAD;EAAM,WAAW,OAAO;YAAxB,CACE,wBAAC,OAAD,EAAO,aAAY,gBAAiB;;;;YAEpC,wBAAC,QAAD;GAAQ,OAAO;IAAE,iBAAiB;IAAgB,OAAO;GAAe;aAAG;EAAc;;;;UACrF;;;;;;AAEV",
+      "names": [],
+      "sources": ["C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Form/Form.jsx"],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "2fc00c0c1f5d3ee39d26ef849e4b30527169b9a8"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Discount/Discount.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Discount/Discount.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 107
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 1
+        },
+        "end": {
+          "line": 50,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Discount",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 35
+          },
+          "end": {
+            "line": 51,
+            "column": 1
+          }
+        },
+        "line": 5
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 104,
+      "1": 234
+    },
+    "f": {
+      "0": 234
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,UAAU;AAEjB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,WAAW;CACjC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB,CACE,wBAAC,MAAD;IAAI,WAAW,OAAO;cAAtB;KACE,wBAAC,QAAD,YAAM,cAAiB;;;;;KAAC;KAAC,wBAAC,QAAD,YAAM,sBAAyB;;;;;IACtD;;;;;aACJ,wBAAC,KAAD;IAAG,WAAW,OAAO;cAAqB;GAGvC;;;;WACA;;;;;YAEL,wBAAC,MAAD,CAAO;;;;UACJ;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Discount/Discount.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "5501955ddf0e3dba72b93a5645bc0fe3732665e7"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/EcoMaterials/EcoMaterials.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/EcoMaterials/EcoMaterials.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 115
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 1
+        },
+        "end": {
+          "line": 51,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "EcoMaterials",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 36
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 39
+          },
+          "end": {
+            "line": 52,
+            "column": 1
+          }
+        },
+        "line": 5
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 100,
+      "1": 225
+    },
+    "f": {
+      "0": 225
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,SAAS;AAEhB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,eAAe;CACrC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB;GACE,wBAAC,OAAD;IAAK,KAAK;IAAK,KAAI;IAAe,WAAW,OAAO;GAAM;;;;;GAC1D,wBAAC,MAAD;IAAI,WAAW,OAAO;cAAO;GAAiC;;;;;GAC9D,wBAAC,KAAD;IAAG,WAAW,OAAO;cAArB;KACE,wBAAC,QAAD,YAAM,qMAIA;;;;;KAAE;KACR,wBAAC,QAAD,YAAM,uBAA0B;;;;;IAC/B;;;;;;EACA;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/EcoMaterials/EcoMaterials.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "8b2d25603e348dde4b735a382f9a9deb141f7050"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersSelect/FiltersSelect.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersSelect/FiltersSelect.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 117
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 22,
+          "column": 10
+        }
+      },
+      "2": {
+        "start": {
+          "line": 8,
+          "column": 19
+        },
+        "end": {
+          "line": 8,
+          "column": 69
+        }
+      },
+      "3": {
+        "start": {
+          "line": 9,
+          "column": 55
+        },
+        "end": {
+          "line": 17,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "FiltersSelect",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 37
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 66
+          },
+          "end": {
+            "line": 23,
+            "column": 1
+          }
+        },
+        "line": 4
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 8,
+            "column": 12
+          },
+          "end": {
+            "line": 8,
+            "column": 13
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 19
+          },
+          "end": {
+            "line": 8,
+            "column": 69
+          }
+        },
+        "line": 8
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 9,
+            "column": 24
+          },
+          "end": {
+            "line": 9,
+            "column": 25
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 55
+          },
+          "end": {
+            "line": 17,
+            "column": 10
+          }
+        },
+        "line": 9
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 40
+          },
+          "end": {
+            "line": 4,
+            "column": 52
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 4,
+              "column": 50
+            },
+            "end": {
+              "line": 4,
+              "column": 52
+            }
+          }
+        ],
+        "line": 4
+      }
+    },
+    "s": {
+      "0": 141,
+      "1": 1774,
+      "2": 44,
+      "3": 12376
+    },
+    "f": {
+      "0": 1774,
+      "1": 44,
+      "2": 12376
+    },
+    "b": {
+      "0": [0]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,cAAc,EAAE,UAAU,CAAC,GAAG,YAAY;CAChE,OACE,wBAAC,UAAD;EACE,WAAW,OAAO;EAClB,cAAc,QAAQ;EACtB,WAAW,MAAM,SAAS,QAAQ,EAAE,CAAC,YAAY,GAAG,EAAE,OAAO,KAAK;YAEjE,QAAQ,KAAK,QAAQ,MACpB,wBAAC,UAAD;GAAQ,OAAO;GAAqB,UAAU,MAAM;aACjD;EACK,GAFoB;;;;SAEpB,CACT;CACK;;;;;AAEZ",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersSelect/FiltersSelect.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "0fabb10f51d63ab1a2c96bc4b19c35d54f4dc51a"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Filters/Filters.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Filters/Filters.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 4,
+          "column": 19
+        },
+        "end": {
+          "line": 4,
+          "column": 105
+        }
+      },
+      "1": {
+        "start": {
+          "line": 7,
+          "column": 1
+        },
+        "end": {
+          "line": 172,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Filters",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 24
+          },
+          "end": {
+            "line": 6,
+            "column": 31
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 65
+          },
+          "end": {
+            "line": 173,
+            "column": 1
+          }
+        },
+        "line": 6
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 136,
+      "1": 440
+    },
+    "f": {
+      "0": 440
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,gBAAgB;AAEzB,OAAO,mBAAmB;AAE1B,OAAO,YAAY;;;AAEnB,eAAe,SAAS,QAAQ,EAAE,QAAQ,uBAAuB;CAC/D,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YACrB,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB,CACE,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB;KACE,wBAAC,KAAD;MAAG,WAAW,OAAO;gBAAM;KAAS;;;;;KACpC,wBAAC,KAAD;MAAG,WAAW,OAAO;gBACnB,wBAAC,OAAD;OACE,OAAM;OACN,QAAO;OACP,SAAQ;OACR,MAAK;OACL,OAAM;iBALR;QAOE,wBAAC,QAAD;SACE,GAAE;SACF,aAAY;SACZ,eAAc;SACd,gBAAe;SACf,QAAO;QACR;;;;;QACD,wBAAC,QAAD;SACE,GAAE;SACF,aAAY;SACZ,eAAc;SACd,gBAAe;SACf,QAAO;QACR;;;;;QACD,wBAAC,QAAD;SACE,GAAE;SACF,aAAY;SACZ,eAAc;SACd,gBAAe;SACf,QAAO;QACR;;;;;QACD,wBAAC,QAAD;SACE,GAAE;SACF,aAAY;SACZ,eAAc;SACd,gBAAe;SACf,QAAO;QACR;;;;;OACE;;;;;;KACJ;;;;;KAEH,wBAAC,eAAD;MACE,SAAS;OAAC;OAAQ;OAAW;OAAW;OAAW;MAAS;MAC5D,UAAU;KACX;;;;;KAED,wBAAC,eAAD;MACE,SAAS;OAAC;OAAS;OAAS;OAAU;OAAO;OAAQ;OAAS;MAAM;MACpE,UAAU;KACX;;;;;KAED,wBAAC,eAAD;MACE,SAAS;OAAC;OAAY;OAAU;OAAY;MAAM;MAClD,UAAU;KACX;;;;;KAED,wBAAC,eAAD;MACE,SAAS;OACP;OACA;OACA;OACA;OACA;OACA;OACA;OACA;OACA;OACA;OACA;OACA;MACF;MACA,UAAU;KACX;;;;;IACE;;;;;aAEL,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB,CAAkC,QAAO,WAAc;;;;;WACpD;;;;;;CACF;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Filters/Filters.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "7f351f28c6cc73a0962a580d109ef8acfda9156d"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersBlock/FiltersBlock.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersBlock/FiltersBlock.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 115
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 1
+        },
+        "end": {
+          "line": 49,
+          "column": 10
+        }
+      },
+      "2": {
+        "start": {
+          "line": 10,
+          "column": 18
+        },
+        "end": {
+          "line": 10,
+          "column": 33
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "FiltersBlock",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 36
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 58
+          },
+          "end": {
+            "line": 50,
+            "column": 1
+          }
+        },
+        "line": 5
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 10,
+            "column": 12
+          },
+          "end": {
+            "line": 10,
+            "column": 13
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 10,
+            "column": 18
+          },
+          "end": {
+            "line": 10,
+            "column": 33
+          }
+        },
+        "line": 10
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 90,
+      "1": 198,
+      "2": 44
+    },
+    "f": {
+      "0": 198,
+      "1": 44
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;AAEnB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,aAAa,EAAE,QAAQ,WAAW;CACxD,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,QAAD;GAAQ,WAAW,OAAO;GAAK,eAAe,QAAQ,MAAM;aAC1D,wBAAC,OAAD;IACE,OAAM;IACN,QAAO;IACP,SAAQ;IACR,MAAK;IACL,OAAM;cAEN,wBAAC,QAAD;KACE,GAAE;KACF,aAAY;KACZ,eAAc;KACd,gBAAe;KACf,QAAO;IACR;;;;;GACE;;;;;EACC;;;;YAER,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAc;EAAY;;;;UAC9C;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersBlock/FiltersBlock.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "173f87e32afdbd3894c6bf0b639103d958babec7"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Follow/Follow.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Follow/Follow.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 19
+        },
+        "end": {
+          "line": 5,
+          "column": 103
+        }
+      },
+      "1": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 94,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Follow",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 24
+          },
+          "end": {
+            "line": 7,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 33
+          },
+          "end": {
+            "line": 95,
+            "column": 1
+          }
+        },
+        "line": 7
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 95,
+      "1": 266
+    },
+    "f": {
+      "0": 266
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,kBAAkB;AACzB,OAAO,kBAAkB;AACzB,OAAO,kBAAkB;AAEzB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,SAAS;CAC/B,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,MAAD;GAAI,WAAW,GAAG,OAAO,MAAM,GAAG,OAAO;aAAzC;IACE,wBAAC,QAAD,YAAM,YAAe;;;;;IAAC;IAAC,wBAAC,QAAD,YAAM,eAAkB;;;;;GAC7C;;;;;YAEJ,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB;IACE,wBAAC,OAAD;KAAK,KAAK;KAAc,KAAI;KAAU,WAAW,OAAO;IAAe;;;;;IACvE,wBAAC,OAAD;KAAK,KAAK;KAAc,KAAI;KAAM,WAAW,OAAO;IAAe;;;;;IACnE,wBAAC,OAAD;KAAK,KAAK;KAAc,KAAI;KAAQ,WAAW,OAAO;IAAe;;;;;IACrE,wBAAC,MAAD,YAAI,cAAe;;;;;IACnB,wBAAC,KAAD;KAAG,WAAW,OAAO;eAArB;MACE,wBAAC,QAAD,YAAM,iGAGA;;;;;MAAE;MACR,wBAAC,QAAD,YAAM,gBAAmB;;;;;KACxB;;;;;;GACA;;;;;UACF;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Follow/Follow.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "18f0aa75637bd482d0ddaf1b0e49bd522292f1a7"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/SocialLink/SocialLink.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/SocialLink/SocialLink.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 111
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 13,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "SocialLink",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 49
+          },
+          "end": {
+            "line": 14,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 116,
+      "1": 930
+    },
+    "f": {
+      "0": 930
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,WAAW,EAAE,YAAY;CAC/C,OACE,wBAAC,KAAD;EAAG,MAAK;EAAI,WAAW,OAAO;EAC3B;CACA;;;;;AAEP",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/SocialLink/SocialLink.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "1b338ebcb3eb43637c787d2c937d20d27bc86a6a"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterSection/FooterSection.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterSection/FooterSection.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 117
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 37
+        },
+        "end": {
+          "line": 6,
+          "column": 55
+        }
+      },
+      "2": {
+        "start": {
+          "line": 7,
+          "column": 35
+        },
+        "end": {
+          "line": 7,
+          "column": 92
+        }
+      },
+      "3": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 16,
+          "column": 8
+        }
+      },
+      "4": {
+        "start": {
+          "line": 9,
+          "column": 23
+        },
+        "end": {
+          "line": 11,
+          "column": 3
+        }
+      },
+      "5": {
+        "start": {
+          "line": 10,
+          "column": 3
+        },
+        "end": {
+          "line": 10,
+          "column": 42
+        }
+      },
+      "6": {
+        "start": {
+          "line": 12,
+          "column": 2
+        },
+        "end": {
+          "line": 12,
+          "column": 50
+        }
+      },
+      "7": {
+        "start": {
+          "line": 13,
+          "column": 2
+        },
+        "end": {
+          "line": 15,
+          "column": 4
+        }
+      },
+      "8": {
+        "start": {
+          "line": 14,
+          "column": 3
+        },
+        "end": {
+          "line": 14,
+          "column": 54
+        }
+      },
+      "9": {
+        "start": {
+          "line": 17,
+          "column": 32
+        },
+        "end": {
+          "line": 20,
+          "column": 2
+        }
+      },
+      "10": {
+        "start": {
+          "line": 18,
+          "column": 2
+        },
+        "end": {
+          "line": 18,
+          "column": 24
+        }
+      },
+      "11": {
+        "start": {
+          "line": 18,
+          "column": 17
+        },
+        "end": {
+          "line": 18,
+          "column": 24
+        }
+      },
+      "12": {
+        "start": {
+          "line": 19,
+          "column": 2
+        },
+        "end": {
+          "line": 19,
+          "column": 33
+        }
+      },
+      "13": {
+        "start": {
+          "line": 19,
+          "column": 26
+        },
+        "end": {
+          "line": 19,
+          "column": 31
+        }
+      },
+      "14": {
+        "start": {
+          "line": 21,
+          "column": 1
+        },
+        "end": {
+          "line": 78,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "FooterSection",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 37
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 77
+          },
+          "end": {
+            "line": 79,
+            "column": 1
+          }
+        },
+        "line": 5
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 8,
+            "column": 11
+          },
+          "end": {
+            "line": 8,
+            "column": 12
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 17
+          },
+          "end": {
+            "line": 16,
+            "column": 2
+          }
+        },
+        "line": 8
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 9,
+            "column": 23
+          },
+          "end": {
+            "line": 9,
+            "column": 24
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 29
+          },
+          "end": {
+            "line": 11,
+            "column": 3
+          }
+        },
+        "line": 9
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 13,
+            "column": 9
+          },
+          "end": {
+            "line": 13,
+            "column": 10
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 15
+          },
+          "end": {
+            "line": 15,
+            "column": 3
+          }
+        },
+        "line": 13
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 17,
+            "column": 32
+          },
+          "end": {
+            "line": 17,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 17,
+            "column": 38
+          },
+          "end": {
+            "line": 20,
+            "column": 2
+          }
+        },
+        "line": 17
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 19,
+            "column": 16
+          },
+          "end": {
+            "line": 19,
+            "column": 17
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 19,
+            "column": 26
+          },
+          "end": {
+            "line": 19,
+            "column": 31
+          }
+        },
+        "line": 19
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 47
+          },
+          "end": {
+            "line": 5,
+            "column": 63
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 5,
+              "column": 58
+            },
+            "end": {
+              "line": 5,
+              "column": 63
+            }
+          }
+        ],
+        "line": 5
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 18,
+            "column": 2
+          },
+          "end": {
+            "line": 18,
+            "column": 24
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 18,
+              "column": 2
+            },
+            "end": {
+              "line": 18,
+              "column": 24
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 18
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 34,
+            "column": 15
+          },
+          "end": {
+            "line": 34,
+            "column": 48
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 34,
+              "column": 28
+            },
+            "end": {
+              "line": 34,
+              "column": 41
+            }
+          },
+          {
+            "start": {
+              "line": 34,
+              "column": 44
+            },
+            "end": {
+              "line": 34,
+              "column": 48
+            }
+          }
+        ],
+        "line": 34
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 66,
+            "column": 12
+          },
+          "end": {
+            "line": 73,
+            "column": 10
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 66,
+              "column": 13
+            },
+            "end": {
+              "line": 66,
+              "column": 23
+            }
+          },
+          {
+            "start": {
+              "line": 66,
+              "column": 27
+            },
+            "end": {
+              "line": 66,
+              "column": 36
+            }
+          },
+          {
+            "start": {
+              "line": 66,
+              "column": 57
+            },
+            "end": {
+              "line": 73,
+              "column": 10
+            }
+          }
+        ],
+        "line": 66
+      }
+    },
+    "s": {
+      "0": 252,
+      "1": 1678,
+      "2": 1678,
+      "3": 1678,
+      "4": 1525,
+      "5": 0,
+      "6": 1525,
+      "7": 1525,
+      "8": 1053,
+      "9": 1678,
+      "10": 187,
+      "11": 34,
+      "12": 153,
+      "13": 153,
+      "14": 1678
+    },
+    "f": {
+      "0": 1678,
+      "1": 1525,
+      "2": 0,
+      "3": 1053,
+      "4": 187,
+      "5": 153
+    },
+    "b": {
+      "0": [1130],
+      "1": [34, 153],
+      "2": [565, 1113],
+      "3": [1678, 1113, 746]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,WAAW,gBAAgB;AAEpC,OAAO,YAAY;;;AAEnB,eAAe,SAAS,cAAc,EAAE,OAAO,WAAW,OAAO,YAAY;CAC3E,MAAM,CAAC,YAAY,iBAAiB,SAAS,QAAQ;CACrD,MAAM,CAAC,WAAW,gBAAgB,SAAS,OAAO,WAAW,oBAAoB,CAAC,CAAC,OAAO;CAE1F,gBAAgB;EACd,MAAM,qBAAqB;GACzB,aAAa,OAAO,cAAc,GAAG;EACvC;EAEA,OAAO,iBAAiB,UAAU,YAAY;EAE9C,aAAa;GACX,OAAO,oBAAoB,UAAU,YAAY;EACnD;CACF,GAAG,CAAC,CAAC;CAEL,MAAM,+BAA+B;EACnC,IAAI,WAAW;EAEf,eAAe,SAAS,CAAC,IAAI;CAC/B;CAEA,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,OAAD;GAAK,WAAW,OAAO;GAAS,SAAS;aAAzC,CACE,wBAAC,MAAD;IAAI,WAAW,OAAO;cAAQ;GAAU;;;;aACxC,wBAAC,QAAD;IAAM,WAAW,aAAa,OAAO,SAAS;cAC5C,wBAAC,OAAD;KACE,OAAM;KACN,QAAO;KACP,SAAQ;KACR,MAAK;KACL,OAAM;eAEN,wBAAC,QAAD;MACE,GAAE;MACF,QAAO;MACP,aAAY;MACZ,eAAc;MACd,gBAAe;KAChB;;;;;IACE;;;;;GACD;;;;WACH;;;;;aACH,cAAc,cAAc,wBAAC,OAAD;GAAK,WAAW,OAAO;GAAQ;EAAc;;;;UACxE;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterSection/FooterSection.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "58efb06f83387ceed69332498d17988597026fe9"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterBottom/FooterBottom.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterBottom/FooterBottom.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 115
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 26,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "FooterBottom",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 36
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 39
+          },
+          "end": {
+            "line": 27,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 116,
+      "1": 310
+    },
+    "f": {
+      "0": 310
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,eAAe;CACrC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,KAAD;GAAG,MAAK;aAAI;EAAoB;;;;YAChC,wBAAC,KAAD;GAAG,MAAK;aAAI;EAAiB;;;;UAC1B;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterBottom/FooterBottom.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "41b43ee17cf52aade76414f00b1e0df5b137cb39"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Footer/Footer.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Footer/Footer.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 19
+        },
+        "end": {
+          "line": 5,
+          "column": 103
+        }
+      },
+      "1": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 264,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Footer",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 24
+          },
+          "end": {
+            "line": 7,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 33
+          },
+          "end": {
+            "line": 265,
+            "column": 1
+          }
+        },
+        "line": 7
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 116,
+      "1": 310
+    },
+    "f": {
+      "0": 310
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;AAEnB,OAAO,gBAAgB;AACvB,OAAO,mBAAmB;AAC1B,OAAO,kBAAkB;;;AAEzB,eAAe,SAAS,SAAS;CAC/B,OACE,wBAAC,UAAD;EAAQ,WAAW,OAAO;YAA1B;GACE,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB,CACE,wBAAC,MAAD;KAAI,WAAW,OAAO;eAAO;IAAc;;;;cAC3C,wBAAC,OAAD;KAAK,WAAW,OAAO;eAAvB;MACE,wBAAC,YAAD,YACE,wBAAC,OAAD;OACE,OAAM;OACN,QAAO;OACP,SAAQ;OACR,MAAK;OACL,OAAM;iBALR;QAOE,wBAAC,QAAD;SACE,GAAE;SACF,MAAK;QACN;;;;;QACD,wBAAC,QAAD;SACE,GAAE;SACF,MAAK;QACN;;;;;QACD,wBAAC,QAAD;SACE,GAAE;SACF,MAAK;QACN;;;;;OACE;;;;;eACK;;;;;MAEZ,wBAAC,YAAD,YACE,wBAAC,OAAD;OACE,OAAM;OACN,QAAO;OACP,SAAQ;OACR,MAAK;OACL,OAAM;iBAEN,wBAAC,QAAD;QACE,GAAE;QACF,MAAK;OACN;;;;;MACE;;;;eACK;;;;;MAEZ,wBAAC,YAAD,YACE,wBAAC,OAAD;OACE,OAAM;OACN,QAAO;OACP,SAAQ;OACR,MAAK;OACL,OAAM;iBAEN,wBAAC,QAAD;QACE,GAAE;QACF,MAAK;OACN;;;;;MACE;;;;eACK;;;;;KACT;;;;;YACF;;;;;;GAEL,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB;KACE,wBAAC,eAAD;MAAe,OAAM;gBAArB;OACE,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAW;;;;;OACvB,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAW;;;;;OACvB,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAO;;;;;OACnB,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAM;;;;;MACL;;;;;;KAEf,wBAAC,eAAD;MAAe,OAAM;MAAmB,UAAU;gBAAlD;OACE,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAsB;;;;;OAClC,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAU;;;;;OACtB,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAsB;;;;;OAClC,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAO;;;;;MACN;;;;;;KAEf,wBAAC,eAAD;MAAe,OAAM;gBAArB;OACE,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAY;;;;;OACxB,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAgB;;;;;OAC5B,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAyB;;;;;OACrC,wBAAC,KAAD;QAAG,MAAK;kBAAI;OAAgB;;;;;MACf;;;;;;IACZ;;;;;;GAEL,wBAAC,cAAD,CAAe;;;;;EACT;;;;;;AAEZ",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Footer/Footer.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "7a171444130ab141cacee7c34fc9a64a1523f483"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewedCard/LastViewedCard.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewedCard/LastViewedCard.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 119
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 27,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "LastViewedCard",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 38
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 49
+          },
+          "end": {
+            "line": 28,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 47,
+      "1": 72
+    },
+    "f": {
+      "0": 72
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,eAAe,EAAE,QAAQ;CAC/C,OACE,wBAAC,MAAD;EAAI,WAAW,OAAO;YACpB,wBAAC,OAAD;GAAK,WAAW,OAAO;aACrB,wBAAC,OAAD;IAAK,KAAK,KAAK;IAAO,KAAK,KAAK;IAAM,WAAW,OAAO;GAAM;;;;;EAC3D;;;;;CACH;;;;;AAER",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewedCard/LastViewedCard.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "5b806a9e8e5667378d8c1d87922f99350188a89c"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetchIds.js": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetchIds.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 25
+        },
+        "end": {
+          "line": 3,
+          "column": 37
+        }
+      },
+      "1": {
+        "start": {
+          "line": 4,
+          "column": 31
+        },
+        "end": {
+          "line": 4,
+          "column": 46
+        }
+      },
+      "2": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 25,
+          "column": 11
+        }
+      },
+      "3": {
+        "start": {
+          "line": 7,
+          "column": 3
+        },
+        "end": {
+          "line": 18,
+          "column": 4
+        }
+      },
+      "4": {
+        "start": {
+          "line": 8,
+          "column": 4
+        },
+        "end": {
+          "line": 8,
+          "column": 21
+        }
+      },
+      "5": {
+        "start": {
+          "line": 9,
+          "column": 21
+        },
+        "end": {
+          "line": 12,
+          "column": 8
+        }
+      },
+      "6": {
+        "start": {
+          "line": 9,
+          "column": 55
+        },
+        "end": {
+          "line": 12,
+          "column": 6
+        }
+      },
+      "7": {
+        "start": {
+          "line": 10,
+          "column": 5
+        },
+        "end": {
+          "line": 10,
+          "column": 55
+        }
+      },
+      "8": {
+        "start": {
+          "line": 10,
+          "column": 18
+        },
+        "end": {
+          "line": 10,
+          "column": 55
+        }
+      },
+      "9": {
+        "start": {
+          "line": 11,
+          "column": 5
+        },
+        "end": {
+          "line": 11,
+          "column": 23
+        }
+      },
+      "10": {
+        "start": {
+          "line": 13,
+          "column": 4
+        },
+        "end": {
+          "line": 13,
+          "column": 22
+        }
+      },
+      "11": {
+        "start": {
+          "line": 15,
+          "column": 4
+        },
+        "end": {
+          "line": 15,
+          "column": 25
+        }
+      },
+      "12": {
+        "start": {
+          "line": 17,
+          "column": 4
+        },
+        "end": {
+          "line": 17,
+          "column": 22
+        }
+      },
+      "13": {
+        "start": {
+          "line": 20,
+          "column": 2
+        },
+        "end": {
+          "line": 24,
+          "column": 3
+        }
+      },
+      "14": {
+        "start": {
+          "line": 21,
+          "column": 3
+        },
+        "end": {
+          "line": 21,
+          "column": 21
+        }
+      },
+      "15": {
+        "start": {
+          "line": 23,
+          "column": 3
+        },
+        "end": {
+          "line": 23,
+          "column": 15
+        }
+      },
+      "16": {
+        "start": {
+          "line": 26,
+          "column": 1
+        },
+        "end": {
+          "line": 26,
+          "column": 24
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "useFetchIds",
+        "decl": {
+          "start": {
+            "line": 2,
+            "column": 24
+          },
+          "end": {
+            "line": 2,
+            "column": 35
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 2,
+            "column": 41
+          },
+          "end": {
+            "line": 27,
+            "column": 1
+          }
+        },
+        "line": 2
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 11
+          },
+          "end": {
+            "line": 5,
+            "column": 12
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 17
+          },
+          "end": {
+            "line": 25,
+            "column": 2
+          }
+        },
+        "line": 5
+      },
+      "2": {
+        "name": "fetchLastViewed",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 17
+          },
+          "end": {
+            "line": 6,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 35
+          },
+          "end": {
+            "line": 19,
+            "column": 3
+          }
+        },
+        "line": 6
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 9,
+            "column": 47
+          },
+          "end": {
+            "line": 9,
+            "column": 48
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 55
+          },
+          "end": {
+            "line": 12,
+            "column": 6
+          }
+        },
+        "line": 9
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 9,
+            "column": 106
+          },
+          "end": {
+            "line": 9,
+            "column": 107
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 115
+          },
+          "end": {
+            "line": 12,
+            "column": 5
+          }
+        },
+        "line": 9
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 10,
+            "column": 5
+          },
+          "end": {
+            "line": 10,
+            "column": 55
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 10,
+              "column": 5
+            },
+            "end": {
+              "line": 10,
+              "column": 55
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 10
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 20,
+            "column": 2
+          },
+          "end": {
+            "line": 24,
+            "column": 3
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 20,
+              "column": 2
+            },
+            "end": {
+              "line": 24,
+              "column": 3
+            }
+          },
+          {
+            "start": {
+              "line": 22,
+              "column": 9
+            },
+            "end": {
+              "line": 24,
+              "column": 3
+            }
+          }
+        ],
+        "line": 20
+      }
+    },
+    "s": {
+      "0": 84,
+      "1": 84,
+      "2": 84,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 42,
+      "14": 0,
+      "15": 42,
+      "16": 84
+    },
+    "f": {
+      "0": 84,
+      "1": 42,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "b": {
+      "0": [0, 0],
+      "1": [0, 42]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,WAAW,gBAAgB;AAEpC,eAAe,SAAS,YAAY,KAAK;CACvC,MAAM,CAAC,MAAM,WAAW,SAAS,CAAC,CAAC;CACnC,MAAM,CAAC,SAAS,cAAc,SAAS,KAAK;CAE5C,gBAAgB;EACd,eAAe,kBAAkB;GAC/B,IAAI;IACF,WAAW,IAAI;IACf,MAAM,WAAW,MAAM,QAAQ,IAC7B,IAAI,KAAK,OACP,MAAM,kCAAkC,IAAI,CAAC,CAAC,MAAM,QAAQ;KAC1D,IAAI,CAAC,IAAI,IAAI,MAAM,IAAI,MAAM,mBAAmB;KAChD,OAAO,IAAI,KAAK;IAClB,CAAC,CACH,CACF;IAEA,QAAQ,QAAQ;GAClB,SAAS,OAAO;IACd,QAAQ,MAAM,KAAK;GACrB,UAAU;IACR,WAAW,KAAK;GAClB;EACF;EAEA,IAAI,IAAI,QAAQ;GACd,gBAAgB;EAClB,OAAO;GACL,QAAQ,CAAC,CAAC;EACZ;CACF,GAAG,CAAC,GAAG,CAAC;CAER,OAAO,CAAC,MAAM,OAAO;AACvB",
+      "names": [],
+      "sources": ["C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetchIds.js"],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "3f7b540c84e2df7acfe0588c1982702721eaec5e"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewed/LastViewed.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewed/LastViewed.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 7,
+          "column": 19
+        },
+        "end": {
+          "line": 7,
+          "column": 111
+        }
+      },
+      "1": {
+        "start": {
+          "line": 10,
+          "column": 29
+        },
+        "end": {
+          "line": 10,
+          "column": 44
+        }
+      },
+      "2": {
+        "start": {
+          "line": 11,
+          "column": 25
+        },
+        "end": {
+          "line": 11,
+          "column": 53
+        }
+      },
+      "3": {
+        "start": {
+          "line": 12,
+          "column": 21
+        },
+        "end": {
+          "line": 12,
+          "column": 38
+        }
+      },
+      "4": {
+        "start": {
+          "line": 13,
+          "column": 1
+        },
+        "end": {
+          "line": 52,
+          "column": 10
+        }
+      },
+      "5": {
+        "start": {
+          "line": 35,
+          "column": 48
+        },
+        "end": {
+          "line": 42,
+          "column": 11
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "LastViewed",
+        "decl": {
+          "start": {
+            "line": 9,
+            "column": 24
+          },
+          "end": {
+            "line": 9,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 37
+          },
+          "end": {
+            "line": 53,
+            "column": 1
+          }
+        },
+        "line": 9
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 35,
+            "column": 22
+          },
+          "end": {
+            "line": 35,
+            "column": 23
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 35,
+            "column": 48
+          },
+          "end": {
+            "line": 42,
+            "column": 11
+          }
+        },
+        "line": 35
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 22,
+            "column": 12
+          },
+          "end": {
+            "line": 47,
+            "column": 10
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 22,
+              "column": 42
+            },
+            "end": {
+              "line": 29,
+              "column": 10
+            }
+          },
+          {
+            "start": {
+              "line": 29,
+              "column": 13
+            },
+            "end": {
+              "line": 47,
+              "column": 10
+            }
+          }
+        ],
+        "line": 22
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 29,
+            "column": 13
+          },
+          "end": {
+            "line": 47,
+            "column": 10
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 29,
+              "column": 39
+            },
+            "end": {
+              "line": 33,
+              "column": 10
+            }
+          },
+          {
+            "start": {
+              "line": 33,
+              "column": 29
+            },
+            "end": {
+              "line": 47,
+              "column": 10
+            }
+          }
+        ],
+        "line": 29
+      }
+    },
+    "s": {
+      "0": 15,
+      "1": 84,
+      "2": 84,
+      "3": 84,
+      "4": 84,
+      "5": 0
+    },
+    "f": {
+      "0": 84,
+      "1": 0
+    },
+    "b": {
+      "0": [84, 0],
+      "1": [0, 0]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,WAAW,gBAAgB;AAEpC,OAAO,YAAY;AACnB,OAAO,oBAAoB;AAE3B,SAAS,qBAAqB;AAE9B,OAAO,YAAY;AACnB,OAAO,iBAAiB;;;AAExB,eAAe,SAAS,aAAa;CACnC,MAAM,EAAE,oBAAoB,cAAc;CAE1C,MAAM,CAAC,MAAM,WAAW,YAAY,eAAe;CAEnD,MAAM,cAAc,KAAK,WAAW;CAEpC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,MAAD;GAAI,WAAW,OAAO;aAAO;EAAe;;;;YAC3C,cACC,wBAAC,KAAD;GAAG,OAAO,EAAE,WAAW,SAAS;aAAG;EAA8C;;;;aAC/E,UACF,wBAAC,QAAD,CAAS;;;;aAET,wBAAC,MAAD;GAAI,WAAW,OAAO;aACnB,KAAK,KAAK,SACT,wBAAC,gBAAD;IAAsB;IAAmB;GAA4B,GAAV,KAAK;;;;UAAK,CACtE;EACC;;;;UAEH;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewed/LastViewed.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "8925f67b55922c900f178d0aafc075a619d2454e"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NavLinks/NavLinks.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NavLinks/NavLinks.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 107
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 37,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "NavLinks",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 48
+          },
+          "end": {
+            "line": 38,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 43,
+      "1": 114
+    },
+    "f": {
+      "0": 114
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,YAAY;;;AAErB,eAAe,SAAS,SAAS,EAAE,aAAa;CAC9C,OACE,wBAAC,OAAD;EAAgB;YAAhB;GACE,wBAAC,MAAD;IAAM,IAAG;cAAQ;GAAU;;;;;GAC3B,wBAAC,MAAD;IAAM,IAAG;cAAI;GAAc;;;;;GAC3B,wBAAC,MAAD;IAAM,IAAG;cAAY;GAAc;;;;;EAChC;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NavLinks/NavLinks.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "8f128ec3af084306f289f59ea10b419ef30f2617"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MobileMenu/MobileMenu.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MobileMenu/MobileMenu.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 19
+        },
+        "end": {
+          "line": 5,
+          "column": 111
+        }
+      },
+      "1": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 67,
+          "column": 10
+        }
+      },
+      "2": {
+        "start": {
+          "line": 13,
+          "column": 19
+        },
+        "end": {
+          "line": 13,
+          "column": 38
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "MobileMenu",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 24
+          },
+          "end": {
+            "line": 7,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 55
+          },
+          "end": {
+            "line": 68,
+            "column": 1
+          }
+        },
+        "line": 7
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 13,
+            "column": 12
+          },
+          "end": {
+            "line": 13,
+            "column": 13
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 19
+          },
+          "end": {
+            "line": 13,
+            "column": 38
+          }
+        },
+        "line": 13
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 28,
+      "1": 0,
+      "2": 0
+    },
+    "f": {
+      "0": 0,
+      "1": 0
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,YAAY;AAErB,OAAO,YAAY;AAEnB,OAAO,cAAc;AACrB,OAAO,SAAS;;;AAEhB,eAAe,SAAS,WAAW,EAAE,kBAAkB;CACrD,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;EAAM,SAAS;YACpC,wBAAC,OAAD;GAAK,WAAW,OAAO;GAAS,UAAU,MAAM,EAAE,gBAAgB;aAAlE;IACE,wBAAC,KAAD;KAAG,WAAW,OAAO;KAAO,SAAS;eAAgB;IAElD;;;;;IACH,wBAAC,UAAD,EAAU,WAAU,SAAU;;;;;IAC9B,wBAAC,OAAD,EAAK,WAAW,OAAO,QAAc;;;;;IACrC,wBAAC,OAAD;KAAK,WAAW,OAAO;eAAvB,CACE,wBAAC,MAAD;MAAM,IAAG;MAAS,WAAW,OAAO;gBAAM;KAEpC;;;;eACN,wBAAC,KAAD;MAAK,MAAM;MAAO,WAAU;KAAc;;;;aACvC;;;;;;GACF;;;;;;CACF;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MobileMenu/MobileMenu.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "b5b43d8f171db9217c5cc8333d173861b823dd0f"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Purchases/Purchases.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Purchases/Purchases.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 4,
+          "column": 19
+        },
+        "end": {
+          "line": 4,
+          "column": 109
+        }
+      },
+      "1": {
+        "start": {
+          "line": 7,
+          "column": 1
+        },
+        "end": {
+          "line": 22,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Purchases",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 24
+          },
+          "end": {
+            "line": 6,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 36
+          },
+          "end": {
+            "line": 23,
+            "column": 1
+          }
+        },
+        "line": 6
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 28,
+      "1": 76
+    },
+    "f": {
+      "0": 76
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;AAEnB,OAAO,SAAS;AAChB,OAAO,cAAc;;;AAErB,eAAe,SAAS,YAAY;CAClC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB,CACE,wBAAC,UAAD,CAAW;;;;YAEX,wBAAC,KAAD,EAAK,WAAU,OAAQ;;;;UACpB;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Purchases/Purchases.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "df30f1f150a920d8cdcb9d2c7b620ff5b727e39d"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Burger/Burger.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Burger/Burger.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 103
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 29,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Burger",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 51
+          },
+          "end": {
+            "line": 30,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 28,
+      "1": 72
+    },
+    "f": {
+      "0": 72
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;;;AAEnB,eAAe,SAAS,OAAO,EAAE,kBAAkB;CACjD,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;EAAQ,SAAS;YAAxC;GACE,wBAAC,QAAD,CAAY;;;;;GACZ,wBAAC,QAAD,CAAY;;;;;GACZ,wBAAC,QAAD,CAAY;;;;;EACT;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Burger/Burger.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "d14da72b68207f93859a3f27c000e6b59f204a94"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Header/Header.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Header/Header.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 8,
+          "column": 19
+        },
+        "end": {
+          "line": 8,
+          "column": 103
+        }
+      },
+      "1": {
+        "start": {
+          "line": 11,
+          "column": 29
+        },
+        "end": {
+          "line": 11,
+          "column": 44
+        }
+      },
+      "2": {
+        "start": {
+          "line": 12,
+          "column": 28
+        },
+        "end": {
+          "line": 14,
+          "column": 2
+        }
+      },
+      "3": {
+        "start": {
+          "line": 13,
+          "column": 2
+        },
+        "end": {
+          "line": 13,
+          "column": 29
+        }
+      },
+      "4": {
+        "start": {
+          "line": 13,
+          "column": 22
+        },
+        "end": {
+          "line": 13,
+          "column": 27
+        }
+      },
+      "5": {
+        "start": {
+          "line": 15,
+          "column": 1
+        },
+        "end": {
+          "line": 64,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Header",
+        "decl": {
+          "start": {
+            "line": 10,
+            "column": 24
+          },
+          "end": {
+            "line": 10,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 10,
+            "column": 33
+          },
+          "end": {
+            "line": 65,
+            "column": 1
+          }
+        },
+        "line": 10
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 12,
+            "column": 28
+          },
+          "end": {
+            "line": 12,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 12,
+            "column": 34
+          },
+          "end": {
+            "line": 14,
+            "column": 2
+          }
+        },
+        "line": 12
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 13,
+            "column": 12
+          },
+          "end": {
+            "line": 13,
+            "column": 13
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 22
+          },
+          "end": {
+            "line": 13,
+            "column": 27
+          }
+        },
+        "line": 13
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 28,
+            "column": 3
+          },
+          "end": {
+            "line": 32,
+            "column": 11
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 28,
+              "column": 3
+            },
+            "end": {
+              "line": 28,
+              "column": 9
+            }
+          },
+          {
+            "start": {
+              "line": 28,
+              "column": 29
+            },
+            "end": {
+              "line": 32,
+              "column": 11
+            }
+          }
+        ],
+        "line": 28
+      }
+    },
+    "s": {
+      "0": 28,
+      "1": 76,
+      "2": 72,
+      "3": 0,
+      "4": 0,
+      "5": 72
+    },
+    "f": {
+      "0": 76,
+      "1": 0,
+      "2": 0
+    },
+    "b": {
+      "0": [72, 0]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,gBAAgB;AAEzB,SAAS,YAAY;AAErB,OAAO,YAAY;AAEnB,OAAO,gBAAgB;AACvB,OAAO,eAAe;AACtB,OAAO,YAAY;AACnB,OAAO,cAAc;;;AAErB,eAAe,SAAS,SAAS;CAC/B,MAAM,CAAC,QAAQ,aAAa,SAAS,KAAK;CAE1C,MAAM,2BAA2B;EAC/B,WAAW,SAAS,CAAC,IAAI;CAC3B;CAEA,OACE,wBAAC,UAAD;EAAQ,WAAW,OAAO;YAA1B;GACE,wBAAC,QAAD,EAAQ,gBAAgB,mBAAqB;;;;;GAC7C,wBAAC,UAAD,EAAU,WAAU,aAAc;;;;;GAEjC,UAAU,wBAAC,YAAD,EAAY,gBAAgB,mBAAqB;;;;;GAE5D,wBAAC,MAAD,aACE,wBAAC,MAAD;IAAM,IAAG;IAAI,WAAW,OAAO;cAAY;GAErC;;;;aACN,wBAAC,MAAD;IAAM,IAAG;IAAI,WAAW,OAAO;cAAW;GAEpC;;;;WACJ;;;;;GAEJ,wBAAC,WAAD,CAAY;;;;;EACN;;;;;;AAEZ",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Header/Header.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "4e31823fde44d1f93e6484564c021160cde38fb3"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MainLayout/MainLayout.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MainLayout/MainLayout.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 19
+        },
+        "end": {
+          "line": 5,
+          "column": 111
+        }
+      },
+      "1": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 31,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "MainLayout",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 24
+          },
+          "end": {
+            "line": 7,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 37
+          },
+          "end": {
+            "line": 32,
+            "column": 1
+          }
+        },
+        "line": 7
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 28,
+      "1": 76
+    },
+    "f": {
+      "0": 76
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,cAAc;AAEvB,OAAO,YAAY;AACnB,OAAO,YAAY;AAEnB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,aAAa;CACnC,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB;GACE,wBAAC,QAAD,CAAS;;;;;GAET,wBAAC,QAAD,CAAS;;;;;GAET,wBAAC,QAAD,CAAS;;;;;EACN;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MainLayout/MainLayout.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "8e89efc9ca20c8e41c6a5ac42e02f15044ded88d"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/PopularSlider/Slider.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/PopularSlider/Slider.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 11,
+          "column": 19
+        },
+        "end": {
+          "line": 11,
+          "column": 110
+        }
+      },
+      "1": {
+        "start": {
+          "line": 14,
+          "column": 37
+        },
+        "end": {
+          "line": 14,
+          "column": 52
+        }
+      },
+      "2": {
+        "start": {
+          "line": 15,
+          "column": 19
+        },
+        "end": {
+          "line": 15,
+          "column": 31
+        }
+      },
+      "3": {
+        "start": {
+          "line": 16,
+          "column": 1
+        },
+        "end": {
+          "line": 129,
+          "column": 10
+        }
+      },
+      "4": {
+        "start": {
+          "line": 20,
+          "column": 25
+        },
+        "end": {
+          "line": 20,
+          "column": 51
+        }
+      },
+      "5": {
+        "start": {
+          "line": 36,
+          "column": 46
+        },
+        "end": {
+          "line": 102,
+          "column": 12
+        }
+      },
+      "6": {
+        "start": {
+          "line": 40,
+          "column": 21
+        },
+        "end": {
+          "line": 40,
+          "column": 56
+        }
+      },
+      "7": {
+        "start": {
+          "line": 104,
+          "column": 20
+        },
+        "end": {
+          "line": 104,
+          "column": 50
+        }
+      },
+      "8": {
+        "start": {
+          "line": 112,
+          "column": 20
+        },
+        "end": {
+          "line": 112,
+          "column": 50
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Slider",
+        "decl": {
+          "start": {
+            "line": 13,
+            "column": 24
+          },
+          "end": {
+            "line": 13,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 59
+          },
+          "end": {
+            "line": 130,
+            "column": 1
+          }
+        },
+        "line": 13
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 20,
+            "column": 13
+          },
+          "end": {
+            "line": 20,
+            "column": 14
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 20,
+            "column": 25
+          },
+          "end": {
+            "line": 20,
+            "column": 51
+          }
+        },
+        "line": 20
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 36,
+            "column": 17
+          },
+          "end": {
+            "line": 36,
+            "column": 18
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 36,
+            "column": 46
+          },
+          "end": {
+            "line": 102,
+            "column": 12
+          }
+        },
+        "line": 36
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 40,
+            "column": 15
+          },
+          "end": {
+            "line": 40,
+            "column": 16
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 40,
+            "column": 21
+          },
+          "end": {
+            "line": 40,
+            "column": 56
+          }
+        },
+        "line": 40
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 104,
+            "column": 14
+          },
+          "end": {
+            "line": 104,
+            "column": 15
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 104,
+            "column": 20
+          },
+          "end": {
+            "line": 104,
+            "column": 50
+          }
+        },
+        "line": 104
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 112,
+            "column": 14
+          },
+          "end": {
+            "line": 112,
+            "column": 15
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 112,
+            "column": 20
+          },
+          "end": {
+            "line": 112,
+            "column": 50
+          }
+        },
+        "line": 112
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 20,
+      "1": 36,
+      "2": 34,
+      "3": 34,
+      "4": 32,
+      "5": 102,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "f": {
+      "0": 36,
+      "1": 32,
+      "2": 102,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,SAAS,cAAc;AACvB,SAAS,kBAAkB;AAC3B,SAAS,QAAQ,mBAAmB;AACpC,SAAS,YAAY;AAErB,OAAO;AACP,OAAO;AACP,OAAO;AAEP,OAAO,WAAW;AAElB,SAAS,qBAAqB;AAE9B,OAAO,YAAY;;;AAEnB,eAAe,SAAS,OAAO,EAAE,UAAU,gBAAgB;CACzD,MAAM,EAAE,4BAA4B,cAAc;CAElD,MAAM,YAAY,OAAO,IAAI;CAE7B,OACE,wBAAC,WAAD;EAAS,WAAW,OAAO;YACzB,wBAAC,QAAD;GACE,SAAS,CAAC,UAAU;GACpB,WAAW,WAAY,UAAU,UAAU;GAC3C,cAAc;GACd,eAAe;GACf,aAAa;IACX,KAAK,EACH,eAAe,EACjB;IACA,KAAM,EACJ,eAAe,EACjB;IACA,MAAM;KACJ,eAAe;KACf,cAAc;IAChB;GACF;GACc;GACd,MAAM;GACN,YAAY,EAAE,WAAW,KAAK;GAC9B,WAAW,OAAO;aApBpB;IAsBG,SAAS,KAAK,YACb,wBAAC,aAAD;KAAa,WAAW,OAAO;eAC7B,wBAAC,MAAD;MAAM,IAAI,SAAS,QAAQ;MAAM,eAAe,wBAAwB,QAAQ,EAAE;gBAChF,wBAAC,OAAD;OAAK,WAAW,OAAO;iBAAvB,CACE,wBAAC,OAAD;QAAK,WAAW,OAAO;kBACrB,wBAAC,OAAD;SAAK,KAAK,QAAQ;SAAO,KAAK,QAAQ;SAAM,WAAW,OAAO;QAAM;;;;;OACjE;;;;iBACL,wBAAC,OAAD;QAAK,WAAW,OAAO;kBAAvB,CACE,wBAAC,KAAD;SAAG,WAAW,OAAO;mBAAO,QAAQ;QAAQ;;;;kBAC5C,wBAAC,OAAD;SAAK,WAAW,OAAO;mBAAvB,CACE,wBAAC,KAAD,YAAI,QAAQ,KAAQ;;;;mBACpB,wBAAC,KAAD,aAAG,KAAE,QAAQ,KAAS;;;;iBACnB;;;;;gBACF;;;;;eACF;;;;;;KACD;;;;;IACK;;;;YACd;IACD,wBAAC,OAAD;KAAO,eAAe,UAAU,SAAS,UAAU;KAAG,WAAW,OAAO;IAAO;;;;;IAC/E,wBAAC,OAAD;KAAO,eAAe,UAAU,SAAS,UAAU;KAAG,WAAW,OAAO;IAAQ;;;;;GAC1E;;;;;;CACD;;;;;AAEb",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/PopularSlider/Slider.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "9ce86fca2df56872d7596450168f50346cf4085b"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MayAlsoLike/MayAlsoLike.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MayAlsoLike/MayAlsoLike.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 19
+        },
+        "end": {
+          "line": 5,
+          "column": 113
+        }
+      },
+      "1": {
+        "start": {
+          "line": 8,
+          "column": 32
+        },
+        "end": {
+          "line": 8,
+          "column": 90
+        }
+      },
+      "2": {
+        "start": {
+          "line": 9,
+          "column": 1
+        },
+        "end": {
+          "line": 45,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "MayAlsoLike",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 24
+          },
+          "end": {
+            "line": 7,
+            "column": 35
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 38
+          },
+          "end": {
+            "line": 46,
+            "column": 1
+          }
+        },
+        "line": 7
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 22,
+            "column": 4
+          },
+          "end": {
+            "line": 26,
+            "column": 12
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 22,
+              "column": 4
+            },
+            "end": {
+              "line": 22,
+              "column": 11
+            }
+          },
+          {
+            "start": {
+              "line": 22,
+              "column": 31
+            },
+            "end": {
+              "line": 26,
+              "column": 12
+            }
+          }
+        ],
+        "line": 22
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 27,
+            "column": 4
+          },
+          "end": {
+            "line": 34,
+            "column": 12
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 27,
+              "column": 4
+            },
+            "end": {
+              "line": 27,
+              "column": 8
+            }
+          },
+          {
+            "start": {
+              "line": 27,
+              "column": 28
+            },
+            "end": {
+              "line": 34,
+              "column": 12
+            }
+          }
+        ],
+        "line": 27
+      }
+    },
+    "s": {
+      "0": 20,
+      "1": 118,
+      "2": 116
+    },
+    "f": {
+      "0": 118
+    },
+    "b": {
+      "0": [116, 40],
+      "1": [116, 36]
+    },
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;AACnB,OAAO,YAAY;AAEnB,OAAO,cAAc;AAErB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,cAAc;CACpC,MAAM,CAAC,MAAM,SAAS,SAAS,SAAS,gDAAgD;CAExF,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YACrB,wBAAC,OAAD;GAAK,WAAW,OAAO;aAAvB;IACE,wBAAC,MAAD;KAAI,WAAW,OAAO;eAAO;IAAqB;;;;;IACjD,WAAW,wBAAC,QAAD,CAAS;;;;;IACpB,QAAQ,wBAAC,QAAD;KAAQ,UAAU;KAAM,cAAc;IAAI;;;;;GAChD;;;;;;CACF;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MayAlsoLike/MayAlsoLike.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "7413568ffd45b21bb14ec18dc63fec2f20574a82"
+  },
+  "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/OrderSummary/OrderSummary.jsx": {
+    "path": "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/OrderSummary/OrderSummary.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 115
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 20
+        },
+        "end": {
+          "line": 6,
+          "column": 97
+        }
+      },
+      "2": {
+        "start": {
+          "line": 6,
+          "column": 58
+        },
+        "end": {
+          "line": 6,
+          "column": 93
+        }
+      },
+      "3": {
+        "start": {
+          "line": 7,
+          "column": 1
+        },
+        "end": {
+          "line": 104,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "OrderSummary",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 36
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 55
+          },
+          "end": {
+            "line": 105,
+            "column": 1
+          }
+        },
+        "line": 5
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 40
+          },
+          "end": {
+            "line": 6,
+            "column": 41
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 58
+          },
+          "end": {
+            "line": 6,
+            "column": 93
+          }
+        },
+        "line": 6
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 14,
+      "1": 54,
+      "2": 100,
+      "3": 54
+    },
+    "f": {
+      "0": 54,
+      "1": 100
+    },
+    "b": {},
+    "inputSourceMap": {
+      "mappings": "AAAA,OAAO,YAAY;AAEnB,OAAO,YAAY;;;AAEnB,eAAe,SAAS,aAAa,EAAE,gBAAgB;CACrD,MAAM,aAAa,aAAa,QAAQ,KAAK,YAAY,MAAM,QAAQ,QAAQ,QAAQ,OAAO,CAAC;CAE/F,OACE,wBAAC,OAAD;EAAK,WAAW,OAAO;YAAvB;GACE,wBAAC,MAAD;IAAI,WAAW,OAAO;cAAO;GAAiB;;;;;GAE9C,wBAAC,OAAD;IAAK,WAAW,OAAO;cAAvB;KACE,wBAAC,OAAD;MAAK,WAAW,OAAO;gBAAvB,CACE,wBAAC,KAAD,YAAG,YAAY;;;;gBACf,wBAAC,KAAD,YACE,wBAAC,UAAD,aAAQ,KAAE,UAAmB;;;;eAC5B;;;;cACA;;;;;;KAEL,wBAAC,OAAD;MAAK,WAAW,OAAO;gBAAvB,CACE,wBAAC,KAAD,YAAG,YAAY;;;;gBACf,wBAAC,KAAD,YACE,wBAAC,UAAD,YAAQ,gBAAqB;;;;eAC5B;;;;cACA;;;;;;KAEL,wBAAC,OAAD;MAAK,WAAW,OAAO;gBAAvB,CACE,wBAAC,KAAD,YACE,wBAAC,UAAD,YAAQ,SAAc;;;;eACrB;;;;gBACH,wBAAC,KAAD,YACE,wBAAC,UAAD,aAAQ,KAAE,UAAmB;;;;eAC5B;;;;cACA;;;;;;IACF;;;;;;GAEL,wBAAC,QAAD;IAAQ,WAAW,OAAO;cAAK;GAAgB;;;;;EAC5C;;;;;;AAET",
+      "names": [],
+      "sources": [
+        "C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/OrderSummary/OrderSummary.jsx"
+      ],
+      "version": 3
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "1805dbb863653e36d9af2a756d630787aa3cb231"
+  }
+}

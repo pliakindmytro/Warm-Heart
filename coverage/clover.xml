@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1796589117277" clover="3.2.0">
+  <project timestamp="1796589117277" name="All files">
+    <metrics statements="119" coveredstatements="91" conditionals="57" coveredconditionals="37" methods="81" coveredmethods="65" elements="257" coveredelements="193" complexity="0" loc="119" ncloc="119" packages="37" files="39" classes="39"/>
+    <package name="components.AddToCard">
+      <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+      <file name="AddToCart.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AddToCard/AddToCart.jsx">
+        <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="12" count="1165" type="stmt"/>
+        <line num="13" count="1165" type="stmt"/>
+        <line num="15" count="1165" type="stmt"/>
+        <line num="23" count="312" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.ArrowsNavigate">
+      <metrics statements="0" coveredstatements="0" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+      <file name="Arrow.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ArrowsNavigate/Arrow.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.AuthLink">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="AuthLink.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/AuthLink/AuthLink.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.Bag">
+      <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+      <file name="Bag.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Bag/Bag.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="8" count="534" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Burger">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Burger.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Burger/Burger.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.Button">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Button.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Button/Button.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.CardDetails">
+      <metrics statements="2" coveredstatements="2" conditionals="5" coveredconditionals="5" methods="1" coveredmethods="1"/>
+      <file name="CardDetails.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/CardDetails/CardDetails.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="5" coveredconditionals="5" methods="1" coveredmethods="1"/>
+        <line num="11" count="1344" type="stmt"/>
+        <line num="13" count="1344" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Comfort">
+      <metrics statements="7" coveredstatements="7" conditionals="4" coveredconditionals="4" methods="3" coveredmethods="3"/>
+      <file name="Comfort.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Comfort/Comfort.jsx">
+        <metrics statements="7" coveredstatements="7" conditionals="4" coveredconditionals="4" methods="3" coveredmethods="3"/>
+        <line num="12" count="174" type="stmt"/>
+        <line num="15" count="1649" type="stmt"/>
+        <line num="16" count="1643" type="stmt"/>
+        <line num="18" count="1603" type="stmt"/>
+        <line num="36" count="84" type="stmt"/>
+        <line num="58" count="56" type="stmt"/>
+        <line num="59" count="56" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Contacts">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Contacts.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Contacts/Contacts.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.ContactsBlock">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="ContactsBlock.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/ContactsBlock/ContactsBlock.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.Counter">
+      <metrics statements="9" coveredstatements="7" conditionals="6" coveredconditionals="2" methods="5" coveredmethods="5"/>
+      <file name="Counter.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Counter/Counter.jsx">
+        <metrics statements="9" coveredstatements="7" conditionals="6" coveredconditionals="2" methods="5" coveredmethods="5"/>
+        <line num="6" count="2383" type="stmt"/>
+        <line num="7" count="210" type="cond" truecount="0" falsecount="1"/>
+        <line num="9" count="210" type="cond" truecount="1" falsecount="1"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="12" count="210" type="stmt"/>
+        <line num="16" count="2383" type="stmt"/>
+        <line num="17" count="252" type="cond" truecount="1" falsecount="1"/>
+        <line num="18" count="0" type="stmt"/>
+        <line num="20" count="252" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Discount">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Discount.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Discount/Discount.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.EcoMaterials">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="EcoMaterials.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/EcoMaterials/EcoMaterials.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.Filters">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Filters.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Filters/Filters.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.FiltersBlock">
+      <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+      <file name="FiltersBlock.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersBlock/FiltersBlock.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="8" count="44" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.FiltersSelect">
+      <metrics statements="2" coveredstatements="2" conditionals="1" coveredconditionals="0" methods="3" coveredmethods="3"/>
+      <file name="FiltersSelect.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FiltersSelect/FiltersSelect.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="1" coveredconditionals="0" methods="3" coveredmethods="3"/>
+        <line num="8" count="44" type="stmt"/>
+        <line num="11" count="12376" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Follow">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Follow.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Follow/Follow.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.Footer">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Footer.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Footer/Footer.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.FooterBottom">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="FooterBottom.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterBottom/FooterBottom.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.FooterSection">
+      <metrics statements="11" coveredstatements="10" conditionals="7" coveredconditionals="7" methods="6" coveredmethods="5"/>
+      <file name="FooterSection.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/FooterSection/FooterSection.jsx">
+        <metrics statements="11" coveredstatements="10" conditionals="7" coveredconditionals="7" methods="6" coveredmethods="5"/>
+        <line num="6" count="1678" type="stmt"/>
+        <line num="7" count="1678" type="stmt"/>
+        <line num="9" count="1678" type="stmt"/>
+        <line num="10" count="1525" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="14" count="1525" type="stmt"/>
+        <line num="16" count="1525" type="stmt"/>
+        <line num="17" count="1053" type="stmt"/>
+        <line num="21" count="1678" type="stmt"/>
+        <line num="22" count="187" type="cond" truecount="1" falsecount="0"/>
+        <line num="24" count="153" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Form">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Form.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Form/Form.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.Header">
+      <metrics statements="3" coveredstatements="2" conditionals="1" coveredconditionals="1" methods="3" coveredmethods="1"/>
+      <file name="Header.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Header/Header.jsx">
+        <metrics statements="3" coveredstatements="2" conditionals="1" coveredconditionals="1" methods="3" coveredmethods="1"/>
+        <line num="13" count="76" type="stmt"/>
+        <line num="15" count="72" type="stmt"/>
+        <line num="16" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Input">
+      <metrics statements="0" coveredstatements="0" conditionals="3" coveredconditionals="2" methods="1" coveredmethods="1"/>
+      <file name="Input.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Input/Input.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="3" coveredconditionals="2" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.LastViewed">
+      <metrics statements="4" coveredstatements="3" conditionals="4" coveredconditionals="1" methods="2" coveredmethods="1"/>
+      <file name="LastViewed.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewed/LastViewed.jsx">
+        <metrics statements="4" coveredstatements="3" conditionals="4" coveredconditionals="1" methods="2" coveredmethods="1"/>
+        <line num="12" count="84" type="stmt"/>
+        <line num="14" count="84" type="stmt"/>
+        <line num="16" count="84" type="stmt"/>
+        <line num="28" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.LastViewedCard">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="LastViewedCard.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/LastViewedCard/LastViewedCard.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.Loader">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Loader.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Loader/Loader.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.MainLayout">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="MainLayout.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MainLayout/MainLayout.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.MayAlsoLike">
+      <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+      <file name="MayAlsoLike.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MayAlsoLike/MayAlsoLike.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="9" count="118" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.MobileMenu">
+      <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="0"/>
+      <file name="MobileMenu.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/MobileMenu/MobileMenu.jsx">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="0"/>
+        <line num="11" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.NavLinks">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="NavLinks.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NavLinks/NavLinks.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.NumButton">
+      <metrics statements="0" coveredstatements="0" conditionals="3" coveredconditionals="3" methods="1" coveredmethods="1"/>
+      <file name="NumButton.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/NumButton/NumButton.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="3" coveredconditionals="3" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.OrderSummary">
+      <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+      <file name="OrderSummary.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/OrderSummary/OrderSummary.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="6" count="100" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.PopularSlider">
+      <metrics statements="7" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="6" coveredmethods="3"/>
+      <file name="Slider.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/PopularSlider/Slider.jsx">
+        <metrics statements="7" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="6" coveredmethods="3"/>
+        <line num="17" count="36" type="stmt"/>
+        <line num="19" count="34" type="stmt"/>
+        <line num="25" count="32" type="stmt"/>
+        <line num="46" count="102" type="stmt"/>
+        <line num="47" count="0" type="stmt"/>
+        <line num="63" count="0" type="stmt"/>
+        <line num="64" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.Purchases">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Purchases.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/Purchases/Purchases.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="components.SocialLink">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="SocialLink.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/components/SocialLink/SocialLink.jsx">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      </file>
+    </package>
+    <package name="contexts">
+      <metrics statements="31" coveredstatements="25" conditionals="14" coveredconditionals="6" methods="13" coveredmethods="9"/>
+      <file name="LastViewedContext.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/LastViewedContext.jsx">
+        <metrics statements="9" coveredstatements="9" conditionals="1" coveredconditionals="1" methods="5" coveredmethods="4"/>
+        <line num="3" count="209" type="stmt"/>
+        <line num="6" count="780" type="stmt"/>
+        <line num="8" count="780" type="stmt"/>
+        <line num="9" count="140" type="stmt"/>
+        <line num="19" count="209" type="stmt"/>
+        <line num="20" count="1763" type="stmt"/>
+        <line num="21" count="1763" type="cond" truecount="1" falsecount="0"/>
+        <line num="22" count="42" type="stmt"/>
+        <line num="23" count="1721" type="stmt"/>
+      </file>
+      <file name="ShoppingCartContext.jsx" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/contexts/ShoppingCartContext.jsx">
+        <metrics statements="22" coveredstatements="16" conditionals="13" coveredconditionals="5" methods="8" coveredmethods="5"/>
+        <line num="3" count="533" type="stmt"/>
+        <line num="5" count="533" type="stmt"/>
+        <line num="7" count="533" type="stmt"/>
+        <line num="8" count="312" type="cond" truecount="1" falsecount="4"/>
+        <line num="10" count="402" type="stmt"/>
+        <line num="12" count="312" type="cond" truecount="1" falsecount="0"/>
+        <line num="13" count="90" type="stmt"/>
+        <line num="14" count="180" type="cond" truecount="2" falsecount="0"/>
+        <line num="20" count="222" type="stmt"/>
+        <line num="24" count="0" type="stmt"/>
+        <line num="27" count="0" type="stmt"/>
+        <line num="28" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="34" count="0" type="stmt"/>
+        <line num="35" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="41" count="0" type="stmt"/>
+        <line num="46" count="1681" type="stmt"/>
+        <line num="48" count="1681" type="stmt"/>
+        <line num="57" count="533" type="stmt"/>
+        <line num="58" count="2416" type="stmt"/>
+        <line num="59" count="2416" type="cond" truecount="1" falsecount="0"/>
+        <line num="60" count="18" type="stmt"/>
+        <line num="61" count="2398" type="stmt"/>
+      </file>
+    </package>
+    <package name="hooks">
+      <metrics statements="34" coveredstatements="21" conditionals="4" coveredconditionals="1" methods="8" coveredmethods="5"/>
+      <file name="useFetch.js" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetch.js">
+        <metrics statements="18" coveredstatements="15" conditionals="1" coveredconditionals="0" methods="3" coveredmethods="3"/>
+        <line num="4" count="3065" type="stmt"/>
+        <line num="5" count="3063" type="stmt"/>
+        <line num="6" count="3063" type="stmt"/>
+        <line num="8" count="3063" type="stmt"/>
+        <line num="9" count="1048" type="stmt"/>
+        <line num="10" count="1048" type="stmt"/>
+        <line num="11" count="1048" type="stmt"/>
+        <line num="12" count="1048" type="stmt"/>
+        <line num="14" count="1048" type="stmt"/>
+        <line num="16" count="967" type="cond" truecount="0" falsecount="1"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="20" count="967" type="stmt"/>
+        <line num="22" count="933" type="stmt"/>
+        <line num="24" count="0" type="stmt"/>
+        <line num="25" count="0" type="stmt"/>
+        <line num="27" count="933" type="stmt"/>
+        <line num="31" count="1048" type="stmt"/>
+        <line num="34" count="3063" type="stmt"/>
+      </file>
+      <file name="useFetchIds.js" path="C:/Users/drako/OneDrive/Рабочий стол/Warm-Heart-С/src/hooks/useFetchIds.js">
+        <metrics statements="16" coveredstatements="6" conditionals="3" coveredconditionals="1" methods="5" coveredmethods="2"/>
+        <line num="4" count="84" type="stmt"/>
+        <line num="5" count="84" type="stmt"/>
+        <line num="7" count="84" type="stmt"/>
+        <line num="9" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="13" count="0" type="stmt"/>
+        <line num="14" count="0" type="cond" truecount="0" falsecount="1"/>
+        <line num="15" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+        <line num="22" count="0" type="stmt"/>
+        <line num="24" count="0" type="stmt"/>
+        <line num="28" count="42" type="cond" truecount="1" falsecount="1"/>
+        <line num="29" count="0" type="stmt"/>
+        <line num="31" count="42" type="stmt"/>
+        <line num="35" count="84" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>

@@ -25,6 +25,13 @@ export default defineConfig([
     },
   },
   {
+    files: ["backend/**/*.js"],
+    languageOptions: {
+      globals: globals.node,
+      sourceType: "commonjs",
+    },
+  },
+  {
     files: ["cypress/**/*.{js,jsx}"],
     languageOptions: {
       globals: {
